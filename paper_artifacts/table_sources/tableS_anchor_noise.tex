@@ -1,0 +1,20 @@
+\begin{table}[t]
+\centering
+\caption{Anchor-noise sensitivity of the frozen WallPath-PI estimator, with 1\% source and target anchors. Anchor noise is the standard deviation of zero-mean Gaussian noise added to the anchor path-loss values. Full-grid and non-anchor RMSE in dB; $n$ is the number of seeds, and the sample SD is shown only when $n=3$. $\Delta$ Full is the change in full-grid RMSE from the reference row (ref.), matched to the available seeds.}
+\label{tab:robustness-noise}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Task & Anchor noise & $n$ & Full RMSE & Non-anchor RMSE & $\Delta$ Full \\
+\midrule
+2 & 0~dB & 3 & 4.819 $\pm$ 0.006 & 4.839 $\pm$ 0.006 & ref. \\
+2 & 1~dB & 3 & 4.852 $\pm$ 0.006 & 4.872 $\pm$ 0.006 & +0.034 \\
+2 & 2~dB & 3 & 4.948 $\pm$ 0.007 & 4.966 $\pm$ 0.007 & +0.130 \\
+2 & 4~dB & 3 & 5.275 $\pm$ 0.010 & 5.286 $\pm$ 0.010 & +0.457 \\
+3 & 0~dB & 1 & 5.299 ($n=1$) & 5.320 ($n=1$) & ref. \\
+3 & 1~dB & 1 & 5.329 ($n=1$) & 5.349 ($n=1$) & +0.030 \\
+3 & 2~dB & 1 & 5.415 ($n=1$) & 5.432 ($n=1$) & +0.115 \\
+3 & 4~dB & 1 & 5.713 ($n=1$) & 5.724 ($n=1$) & +0.414 \\
+\bottomrule
+\end{tabular}
+\end{table}

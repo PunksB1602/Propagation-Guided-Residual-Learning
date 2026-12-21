@@ -1,0 +1,30 @@
+\begin{table*}[htbp]
+\centering
+\caption{Task~1 full-grid and non-anchor mean per-map RMSE (dB) on B21--B25. Columns give the anchor fraction $\rho$. Non-anchor scores exclude supplied measurement pixels. Mean $\pm$ sample SD across seeds 11, 22, and 33. Bold indicates the lowest score at each rate in each panel.}
+\label{tab:task1-rmse}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Method & 0.005 & 0.010 & 0.050 & 0.100 \\
+\midrule
+\multicolumn{5}{l}{\textit{Full-grid RMSE}} \\
+WallPath-PI & 3.328 $\pm$ 0.015 & 2.967 $\pm$ 0.008 & 2.249 $\pm$ 0.007 & 1.951 $\pm$ 0.003 \\
+Direct RF & 3.222 $\pm$ 0.013 & 2.890 $\pm$ 0.009 & 2.228 $\pm$ 0.008 & 1.949 $\pm$ 0.001 \\
+Direct ExtraTrees & \textbf{3.205 $\pm$ 0.017} & \textbf{2.878 $\pm$ 0.015} & \textbf{2.214 $\pm$ 0.006} & \textbf{1.938 $\pm$ 0.002} \\
+Multi-wall residual IDW & 4.094 $\pm$ 0.031 & 3.681 $\pm$ 0.022 & 2.987 $\pm$ 0.011 & 2.748 $\pm$ 0.005 \\
+IDW & 4.774 $\pm$ 0.006 & 4.244 $\pm$ 0.015 & 3.371 $\pm$ 0.005 & 3.079 $\pm$ 0.003 \\
+Multi-wall & 6.059 $\pm$ 0.010 & 5.954 $\pm$ 0.009 & 5.870 $\pm$ 0.001 & 5.861 $\pm$ 0.000 \\
+Log-distance & 7.502 $\pm$ 0.003 & 7.468 $\pm$ 0.001 & 7.444 $\pm$ 0.000 & 7.442 $\pm$ 0.000 \\
+\midrule
+\multicolumn{5}{l}{\textit{Non-anchor RMSE}} \\
+WallPath-PI & 3.336 $\pm$ 0.015 & 2.981 $\pm$ 0.008 & 2.305 $\pm$ 0.007 & 2.054 $\pm$ 0.003 \\
+Direct RF & 3.229 $\pm$ 0.013 & 2.903 $\pm$ 0.009 & 2.280 $\pm$ 0.008 & 2.048 $\pm$ 0.001 \\
+Direct ExtraTrees & \textbf{3.212 $\pm$ 0.017} & \textbf{2.891 $\pm$ 0.015} & \textbf{2.265 $\pm$ 0.006} & \textbf{2.034 $\pm$ 0.002} \\
+Multi-wall residual IDW & 4.104 $\pm$ 0.031 & 3.700 $\pm$ 0.022 & 3.065 $\pm$ 0.012 & 2.897 $\pm$ 0.005 \\
+IDW & 4.786 $\pm$ 0.006 & 4.265 $\pm$ 0.015 & 3.458 $\pm$ 0.006 & 3.246 $\pm$ 0.004 \\
+Multi-wall & 6.060 $\pm$ 0.011 & 5.956 $\pm$ 0.009 & 5.871 $\pm$ 0.001 & 5.863 $\pm$ 0.001 \\
+Log-distance & 7.502 $\pm$ 0.003 & 7.469 $\pm$ 0.001 & 7.445 $\pm$ 0.000 & 7.442 $\pm$ 0.000 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

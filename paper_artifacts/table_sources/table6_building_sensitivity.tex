@@ -1,0 +1,19 @@
+\begin{table}[t]
+\centering
+\caption{Building-level frozen-transfer RMSE comparison against uncorrected Direct RF at 1\% target anchors. Positive values indicate lower RMSE for WallPath-PI. Each building entry is the mean paired per-map RMSE difference across three anchor seeds. The last row reports the range after excluding each building in turn and recomputing the map-count-weighted mean. These are evaluation-subset sensitivity checks, not leave-one-building-out retraining.}
+\label{tab:building-exclusion-sensitivity}
+\small
+\begin{tabular}{lcc}
+\toprule
+Building & Task 2 (dB) & Task 3 (dB) \\
+\midrule
+B21 & +0.168 & +0.693 \\
+B22 & $-$0.068 & +0.281 \\
+B23 & +0.318 & +0.923 \\
+B24 & +0.085 & +0.510 \\
+B25 & +0.039 & +0.353 \\
+\midrule
+Omit-one range & [0.056, 0.153] & [0.459, 0.620] \\
+\bottomrule
+\end{tabular}
+\end{table}

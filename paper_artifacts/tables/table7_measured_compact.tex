@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Pooled point-level RMSE (dB) on the measured 3.5~GHz data, averaged over three seeds. All models are fitted on the measured data. In the few-shot columns, which withhold a scenario, the learned estimators are refitted with the target anchors, the multi-wall and log-distance models add a bias fitted on them, and only non-anchor observations are scored. Bold marks the lowest value in each column.}
+\label{tab:external-compact-main}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{3}{c}{Measured-data splits} & \multicolumn{3}{c}{Scenario-held-out few-shot} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & Random & Config. & Scenario & 1\% & 5\% & 10\% \\
+\midrule
+WallPath-PI & 6.493 & 7.040 & 10.957 & 9.857 & 8.246 & 7.539 \\
+WallPath-RF & 6.450 & \textbf{6.974} & 11.100 & 9.834 & 8.294 & 7.590 \\
+Direct RF & \textbf{6.364} & 7.097 & 10.892 & 9.293 & 8.047 & 7.557 \\
+Direct ExtraTrees & 6.643 & 7.148 & 11.143 & 9.044 & \textbf{7.882} & \textbf{7.432} \\
+Multi-wall & 7.059 & 7.383 & \textbf{10.083} & \textbf{9.036} & 8.345 & 8.275 \\
+Log-distance & 9.997 & 10.149 & 14.995 & 9.203 & 8.487 & 8.482 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,26 @@
+\begin{table*}[htbp]
+\centering
+\caption{Mean per-map RMSE (dB) of the neural models and WallPath-PI at 1\% anchors, under full-grid and non-anchor scoring, as mean $\pm$ SD over the three anchor seeds. The neural results come from a separate implementation and are not strictly paired with those of WallPath-PI. Bold marks the lowest value in each column of each panel.}
+\label{tab:neural-reconstruction}
+\small
+\setlength{\tabcolsep}{8pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Method & Task 1 & Task 2 & Task 3 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Full-grid RMSE}} \\
+WallPath-PI & 2.967 $\pm$ 0.008 & 4.819 $\pm$ 0.006 & 5.320 $\pm$ 0.018 \\
+Direct U-Net & 2.162 $\pm$ 0.037 & 5.156 $\pm$ 0.053 & 6.590 $\pm$ 0.147 \\
+Direct U-Net + anchor bias & 2.156 $\pm$ 0.030 & 4.401 $\pm$ 0.071 & 4.969 $\pm$ 0.125 \\
+Residual U-Net & \textbf{2.085 $\pm$ 0.014} & \textbf{3.725 $\pm$ 0.098} & \textbf{4.077 $\pm$ 0.134} \\
+RadioUNet-S & 2.584 $\pm$ 0.041 & 4.293 $\pm$ 0.050 & 4.607 $\pm$ 0.061 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Non-anchor RMSE}} \\
+WallPath-PI & 2.981 $\pm$ 0.008 & 4.839 $\pm$ 0.006 & 5.340 $\pm$ 0.019 \\
+Direct U-Net & 2.168 $\pm$ 0.037 & 5.166 $\pm$ 0.053 & 6.600 $\pm$ 0.147 \\
+Direct U-Net + anchor bias & 2.163 $\pm$ 0.030 & 4.411 $\pm$ 0.071 & 4.980 $\pm$ 0.125 \\
+Residual U-Net & \textbf{2.072 $\pm$ 0.012} & \textbf{3.725 $\pm$ 0.097} & \textbf{4.080 $\pm$ 0.132} \\
+RadioUNet-S & 2.595 $\pm$ 0.041 & 4.309 $\pm$ 0.050 & 4.623 $\pm$ 0.060 \\
+\bottomrule
+\end{tabular}
+\end{table*}

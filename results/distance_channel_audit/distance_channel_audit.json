@@ -1,0 +1,92 @@
+{
+  "summary": {
+    "audit_type": "distance_channel_equivalence",
+    "files_audited": 32750,
+    "tolerance_m": 1e-06,
+    "pipeline_min_distance_m": 0.25,
+    "primary_comparison": {
+      "description": "stored distance_img treated as metres versus the pipeline's canonical tx_xy=[x,y] geometric distance with distance floor",
+      "maximum_absolute_difference_m": 1.25,
+      "mean_absolute_difference_m": 0.48824848461956283,
+      "mismatched_valid_pixels": 3431897692,
+      "valid_pixels": 3440437280,
+      "numerically_equivalent": false
+    },
+    "best_candidate": {
+      "candidate": "canonical_direct_unfloored",
+      "files": 32750,
+      "valid_pixels": 3440437280,
+      "maximum_absolute_difference_m": 1.25,
+      "mean_absolute_difference_m": 0.488246113264024,
+      "mismatched_valid_pixels": 3431865000,
+      "mismatch_fraction": 0.9975083748656508
+    },
+    "best_swapped_candidate": {
+      "candidate": "swapped_direct_pipeline",
+      "files": 32750,
+      "valid_pixels": 3440437280,
+      "maximum_absolute_difference_m": 209.83401178074064,
+      "mean_absolute_difference_m": 23.18021214572587,
+      "mismatched_valid_pixels": 3440160230,
+      "mismatch_fraction": 0.9999194724456654
+    },
+    "axis_ordering_explains_discrepancy": false,
+    "manuscript_wording": "Distance was recomputed geometrically from transmitter coordinates and grid resolution."
+  },
+  "aggregate_candidates": [
+    {
+      "candidate": "canonical_direct_pipeline",
+      "files": 32750,
+      "valid_pixels": 3440437280,
+      "maximum_absolute_difference_m": 1.25,
+      "mean_absolute_difference_m": 0.48824848461956283,
+      "mismatched_valid_pixels": 3431897692,
+      "mismatch_fraction": 0.9975178771461284
+    },
+    {
+      "candidate": "canonical_direct_unfloored",
+      "files": 32750,
+      "valid_pixels": 3440437280,
+      "maximum_absolute_difference_m": 1.25,
+      "mean_absolute_difference_m": 0.488246113264024,
+      "mismatched_valid_pixels": 3431865000,
+      "mismatch_fraction": 0.9975083748656508
+    },
+    {
+      "candidate": "canonical_pixels_to_metres_pipeline",
+      "files": 32750,
+      "valid_pixels": 3440437280,
+      "maximum_absolute_difference_m": 143.72992714642442,
+      "mean_absolute_difference_m": 39.449170563206245,
+      "mismatched_valid_pixels": 3440436964,
+      "mismatch_fraction": 0.9999999081512103
+    },
+    {
+      "candidate": "canonical_pixels_to_metres_unfloored",
+      "files": 32750,
+      "valid_pixels": 3440437280,
+      "maximum_absolute_difference_m": 143.72992714642442,
+      "mean_absolute_difference_m": 39.44916819185071,
+      "mismatched_valid_pixels": 3440404330,
+      "mismatch_fraction": 0.9999904227290549
+    },
+    {
+      "candidate": "swapped_direct_pipeline",
+      "files": 32750,
+      "valid_pixels": 3440437280,
+      "maximum_absolute_difference_m": 209.83401178074064,
+      "mean_absolute_difference_m": 23.18021214572587,
+      "mismatched_valid_pixels": 3440160230,
+      "mismatch_fraction": 0.9999194724456654
+    },
+    {
+      "candidate": "swapped_pixels_to_metres_pipeline",
+      "files": 32750,
+      "valid_pixels": 3440437280,
+      "maximum_absolute_difference_m": 211.39264069253028,
+      "mean_absolute_difference_m": 43.28231786175214,
+      "mismatched_valid_pixels": 3440267907,
+      "mismatch_fraction": 0.9999507699207352
+    }
+  ]
+}

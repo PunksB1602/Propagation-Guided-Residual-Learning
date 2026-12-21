@@ -1,0 +1,49 @@
+{
+  "purpose": "Neural comparison: matched direct/residual U-Net and author-code RadioUNet indoor adaptation",
+  "dependencies": "python -m pip install -r requirements.txt",
+  "upstream": {
+    "repository": "https://github.com/RonLevie/RadioUNet.git",
+    "commit": "36ab70663443af615c37051ce97da14d04925c7a",
+    "license": "MIT; retain upstream LICENSE",
+    "setup_commands": [
+      "git clone https://github.com/RonLevie/RadioUNet.git third_party/RadioUNet",
+      "git -C third_party/RadioUNet checkout --detach 36ab70663443af615c37051ce97da14d04925c7a"
+    ]
+  },
+  "data": {
+    "source": "data/icassp2025_indoor_converted_task1_full",
+    "target": "data/icassp2025_indoor_converted_task3_full",
+    "selection_train_buildings": "B1-B16",
+    "selection_validation_buildings": "B17-B20",
+    "final_source_buildings": "B1-B20",
+    "heldout_buildings": "B21-B25",
+    "source_anchor_rate": 0.01,
+    "seeds": [
+      11,
+      22,
+      33
+    ]
+  },
+  "commands_from_repository_root": {
+    "unet_selection": "python -u scripts/analysis/run_neural_unet_selection.py",
+    "unet_final": "python -u scripts/analysis/run_neural_unet_final.py --phase central",
+    "unet_sensitivity": "python -u scripts/analysis/run_neural_unet_final.py --phase sensitivity",
+    "radiounet_selection_and_seed11": "python -u scripts/analysis/run_neural_radiounet.py --config configs/config_neural_radiounet_seed11.yaml --out-dir results/neural_radiounet_seed11",
+    "radiounet_ceiling_continuation_if_needed": "python -u scripts/analysis/run_neural_radiounet.py --config configs/config_neural_radiounet_seed11.yaml --out-dir results/neural_radiounet_seed11 --extend-selection 20",
+    "radiounet_seeds22_33": "python -u scripts/analysis/run_neural_radiounet.py --config configs/config_neural_radiounet_seeds22_33.yaml --out-dir results/neural_radiounet_seeds22_33 --selection-from results/neural_radiounet_seed11",
+    "diagnostics": "python scripts/analysis/report_neural_diagnostics.py --full-train-audit"
+  },
+  "observed_source_selected_epochs": {
+    "unet_direct": 36,
+    "unet_residual": 45,
+    "radiounet_stage1": 40,
+    "radiounet_stage2": 68
+  },
+  "method_notes": [
+    "RadioUNet is an indoor dataset adaptation, not reproduction of the original urban benchmark scores.",
+    "RadioUNet has reflectance, transmittance, transmitter raster, sparse gain and anchor-mask channels; U-Net uses engineered features plus anchor mask.",
+    "Frozen transfer updates only permitted anchor-derived inputs and analytic prior, never source network weights.",
+    "Epoch selection uses source validation only. Final refits do not tune on held-out results.",
+    "Generated data and checkpoints are not included in the repository."
+  ]
+}

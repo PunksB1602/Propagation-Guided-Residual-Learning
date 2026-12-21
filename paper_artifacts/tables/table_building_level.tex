@@ -1,0 +1,26 @@
+\begin{table*}[!htbp]
+\centering
+\caption{Building-level paired RMSE differences (dB) under frozen transfer at 1\% anchors, averaged over the maps of a building and the three anchor seeds. Each entry is the comparator's minus the candidate's RMSE, so positive values favor the first-named method. The omit-one range, the 95\% interval, and Maps are defined as in Table~\ref{tab:contrasts}.}
+\label{tab:building-level}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{2}{c}{WallPath-PI vs Direct ExtraTrees} & \multicolumn{2}{c}{Log-distance residual vs direct} & \multicolumn{2}{c}{WallPath-PI vs Direct RF} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+Building & Task 2 & Task 3 & Task 2 & Task 3 & Task 2 & Task 3 \\
+\midrule
+B21 & 1.908 & 4.473 & 3.840 & 8.917 & 0.168 & 0.693 \\
+B22 & 0.098 & 1.571 & 0.728 & 4.074 & $-$0.068 & 0.281 \\
+B23 & 0.627 & 2.178 & 1.818 & 5.485 & 0.318 & 0.923 \\
+B24 & 0.284 & 1.820 & 1.127 & 4.650 & 0.085 & 0.510 \\
+B25 & 0.586 & 2.194 & 1.105 & 4.745 & 0.039 & 0.353 \\
+\midrule
+All maps & 0.701 & 2.447 & 1.723 & 5.574 & 0.108 & 0.552 \\
+Omit-one range & [0.399, 0.851] & [1.941, 2.666] & [1.194, 1.972] & [4.739, 5.949] & [0.056, 0.153] & [0.459, 0.620] \\
+95\% interval & [0.270, 1.319] & [1.770, 3.487] & [0.959, 2.813] & [4.439, 7.262] & [0.001, 0.225] & [0.356, 0.758] \\
+Maps (\%) & 60.7 & 93.0 & 74.9 & 96.6 & 49.9 & 87.3 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

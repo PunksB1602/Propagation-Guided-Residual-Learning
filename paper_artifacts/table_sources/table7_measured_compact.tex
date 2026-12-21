@@ -1,0 +1,20 @@
+\begin{table}[htbp]
+\centering
+\caption{Compact external measured 3.5~GHz comparison: pooled pointwise RMSE (dB; lower is better), averaged over seeds 11, 22, and 33. Random, configuration-held-out, and scenario-held-out columns use models fitted on the measured dataset. Few-shot columns use leave-scenario-out evaluation and score non-anchor target observations. In the few-shot columns, the learned estimators are refitted with the target anchors, while the multi-wall and log-distance models receive additive bias calibration. Thus, the few-shot variants are not identical to their grouped counterparts. Bold marks the lowest RMSE in each column. Supplementary Sections~S3.6 and~S3.7 report the seed dispersion and additional zero-shot controls.}
+\label{tab:external-compact-main}
+\small
+\begin{tabular}{lcccccc}
+\toprule
+& \multicolumn{3}{c}{Measured-data splits} & \multicolumn{3}{c}{Scenario-held-out few-shot} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+Method & Random & Config. & Scenario & 1\% & 5\% & 10\% \\
+\midrule
+WallPath-PI & 6.493 & 7.040 & 10.957 & 9.857 & 8.246 & 7.539 \\
+WallPath-RF & 6.450 & \textbf{6.974} & 11.100 & 9.834 & 8.294 & 7.590 \\
+Direct RF & \textbf{6.364} & 7.097 & 10.892 & 9.293 & 8.047 & 7.557 \\
+Direct ExtraTrees & 6.643 & 7.148 & 11.143 & 9.044 & \textbf{7.882} & \textbf{7.432} \\
+Multi-wall & 7.059 & 7.383 & \textbf{10.083} & \textbf{9.036} & 8.345 & 8.275 \\
+Log-distance & 9.997 & 10.149 & 14.995 & 9.203 & 8.487 & 8.482 \\
+\bottomrule
+\end{tabular}
+\end{table}

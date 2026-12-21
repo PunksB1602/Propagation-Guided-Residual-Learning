@@ -1,0 +1,18 @@
+\begin{table}[t]
+\centering
+\caption{Target-anchor-rate sensitivity of the frozen WallPath-PI estimator, with source training fixed at 1\% anchors and no added noise. Full-grid and non-anchor RMSE in dB; $n$ is the number of seeds, and the sample SD is shown only when $n=3$. $\Delta$ Full is the change in full-grid RMSE from the reference row (ref.), matched to the available seeds.}
+\label{tab:robustness-rate}
+\small
+\begin{tabular}{lccccc}
+\toprule
+Task & Anchor rate & $n$ & Full RMSE & Non-anchor RMSE & $\Delta$ Full \\
+\midrule
+2 & 0.5\% & 3 & 5.429 $\pm$ 0.021 & 5.441 $\pm$ 0.021 & +0.610 \\
+2 & 1\% & 3 & 4.819 $\pm$ 0.006 & 4.839 $\pm$ 0.006 & ref. \\
+2 & 5\% & 3 & 3.932 $\pm$ 0.032 & 4.006 $\pm$ 0.033 & $-$0.886 \\
+3 & 0.5\% & 3 & 5.946 $\pm$ 0.018 & 5.958 $\pm$ 0.018 & +0.626 \\
+3 & 1\% & 3 & 5.320 $\pm$ 0.018 & 5.340 $\pm$ 0.019 & ref. \\
+3 & 5\% & 1 & 4.487 ($n=1$) & 4.555 ($n=1$) & $-$0.812 \\
+\bottomrule
+\end{tabular}
+\end{table}

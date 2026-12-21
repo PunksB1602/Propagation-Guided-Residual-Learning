@@ -1,0 +1,50 @@
+\begin{table*}[htbp]
+\centering
+\caption{Mean per-map RMSE (dB) at 1\% anchors on the held-out buildings B21--B25, as mean $\pm$ SD over the three anchor seeds. On Task~2 (unseen frequencies) and Task~3 (unseen frequencies and antennas) the Task~1 estimators are applied frozen. Non-anchor scoring excludes the anchor pixels, and the cross-fitted bias correction applies only to transfer. Bold marks the lowest value in each column of each panel; neural models are compared in Table~\ref{tab:neural-reconstruction}.}
+\label{tab:transfer-main}
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Method & Task 1 & Task 2 & Task 3 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Full-grid RMSE}} \\
+Log-distance prior & 7.468 $\pm$ 0.001 & 10.865 $\pm$ 0.002 & 11.500 $\pm$ 0.001 \\
+Multi-wall prior & 5.954 $\pm$ 0.009 & 9.338 $\pm$ 0.007 & 10.152 $\pm$ 0.001 \\
+Multi-wall residual IDW & 3.681 $\pm$ 0.022 & 5.627 $\pm$ 0.012 & 5.856 $\pm$ 0.003 \\
+\addlinespace[3pt]
+Direct RF & 2.890 $\pm$ 0.009 & 4.927 $\pm$ 0.003 & 5.871 $\pm$ 0.019 \\
+Direct ExtraTrees & 2.878 $\pm$ 0.015 & 5.519 $\pm$ 0.043 & 7.767 $\pm$ 0.097 \\
+\addlinespace[3pt]
+Direct RF + cross-fitted bias & -- & 4.797 $\pm$ 0.003 & 5.402 $\pm$ 0.013 \\
+Direct ExtraTrees + cross-fitted bias & -- & 4.900 $\pm$ 0.003 & 5.657 $\pm$ 0.020 \\
+\addlinespace[3pt]
+WallPath-PI & 2.967 $\pm$ 0.008 & 4.819 $\pm$ 0.006 & 5.320 $\pm$ 0.018 \\
+WallPath-RF & 2.998 $\pm$ 0.016 & 5.240 $\pm$ 0.036 & 6.300 $\pm$ 0.084 \\
+WallPath-Calibrated & 3.019 $\pm$ 0.014 & 5.134 $\pm$ 0.040 & 6.276 $\pm$ 0.079 \\
+\addlinespace[3pt]
+Log-distance direct ExtraTrees & \textbf{2.643 $\pm$ 0.006} & 6.016 $\pm$ 0.157 & 10.076 $\pm$ 0.312 \\
+Log-distance residual ExtraTrees & 2.665 $\pm$ 0.010 & \textbf{4.292 $\pm$ 0.002} & \textbf{4.501 $\pm$ 0.005} \\
+Log-distance residual ExtraTrees, no wall inputs & 2.794 $\pm$ 0.009 & 4.424 $\pm$ 0.003 & 4.563 $\pm$ 0.006 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Non-anchor RMSE}} \\
+Log-distance prior & 7.469 $\pm$ 0.001 & 10.866 $\pm$ 0.002 & 11.501 $\pm$ 0.001 \\
+Multi-wall prior & 5.956 $\pm$ 0.009 & 9.341 $\pm$ 0.007 & 10.154 $\pm$ 0.001 \\
+Multi-wall residual IDW & 3.700 $\pm$ 0.022 & 5.656 $\pm$ 0.012 & 5.886 $\pm$ 0.003 \\
+\addlinespace[3pt]
+Direct RF & 2.903 $\pm$ 0.009 & 4.946 $\pm$ 0.003 & 5.890 $\pm$ 0.019 \\
+Direct ExtraTrees & 2.891 $\pm$ 0.015 & 5.536 $\pm$ 0.042 & 7.780 $\pm$ 0.097 \\
+\addlinespace[3pt]
+Direct RF + cross-fitted bias & -- & 4.816 $\pm$ 0.003 & 5.421 $\pm$ 0.013 \\
+Direct ExtraTrees + cross-fitted bias & -- & 4.918 $\pm$ 0.003 & 5.674 $\pm$ 0.020 \\
+\addlinespace[3pt]
+WallPath-PI & 2.981 $\pm$ 0.008 & 4.839 $\pm$ 0.006 & 5.340 $\pm$ 0.019 \\
+WallPath-RF & 3.012 $\pm$ 0.016 & 5.259 $\pm$ 0.036 & 6.318 $\pm$ 0.083 \\
+WallPath-Calibrated & 3.032 $\pm$ 0.014 & 5.155 $\pm$ 0.040 & 6.298 $\pm$ 0.079 \\
+\addlinespace[3pt]
+Log-distance direct ExtraTrees & \textbf{2.654 $\pm$ 0.006} & 6.031 $\pm$ 0.156 & 10.086 $\pm$ 0.312 \\
+Log-distance residual ExtraTrees & 2.678 $\pm$ 0.010 & \textbf{4.313 $\pm$ 0.002} & \textbf{4.523 $\pm$ 0.005} \\
+Log-distance residual ExtraTrees, no wall inputs & 2.807 $\pm$ 0.009 & 4.446 $\pm$ 0.003 & 4.585 $\pm$ 0.006 \\
+\bottomrule
+\end{tabular}
+\end{table*}

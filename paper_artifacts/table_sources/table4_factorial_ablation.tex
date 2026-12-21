@@ -1,0 +1,19 @@
+\begin{table*}[htbp]
+\centering
+\caption{Controlled $2\times2$ factorial ablation at 1\% target anchors. Values are mean per-map full-grid RMSE $\pm$ sample SD across seeds 11, 22, and 33 (dB). MW denotes the multi-wall base; RIDW denotes residual IDW added to that base. Residual context refers to the six-channel feature group, not all anchor-derived information, and Features is the number of input features. Source estimators are frozen for Tasks~2 and~3; bold identifies the best cell within each task.}
+\label{tab:factorial-ablation}
+\small
+\setlength{\tabcolsep}{5pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{cllcccc}
+\toprule
+Cell & Prediction base & Residual context & Features & Task 1 & Task 2 & Task 3 \\
+\midrule
+A & MW & Present & 27 & 2.967 $\pm$ 0.008 & 4.819 $\pm$ 0.006 & \textbf{5.320 $\pm$ 0.018} \\
+B & MW & Omitted & 21 & 4.879 $\pm$ 0.014 & 8.307 $\pm$ 0.023 & 10.885 $\pm$ 0.059 \\
+C & MW+RIDW & Present & 27 & \textbf{2.911 $\pm$ 0.005} & \textbf{4.782 $\pm$ 0.025} & 5.329 $\pm$ 0.073 \\
+D & MW+RIDW & Omitted & 21 & 3.144 $\pm$ 0.012 & 5.298 $\pm$ 0.057 & 6.354 $\pm$ 0.191 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

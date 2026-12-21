@@ -1,0 +1,25 @@
+\begin{table*}[t]
+\centering
+\caption{Frozen transfer from Task~1 to Tasks~2 and~3 at 1\% target anchors. Values are mean per-map RMSE $\pm$ sample SD across matched seeds 11, 22, and 33 (dB). Non-anchor scoring excludes supplied target measurement pixels. Source-trained estimators remain frozen; the target anchors refit the priors and bias corrections and regenerate the anchor-derived features. Bold marks the lowest error among the methods displayed here; neural comparisons are reported separately. For reference, the plain multi-wall prior, which is not listed, has mean full-grid RMSE of 9.338~dB on Task~2 and 10.152~dB on Task~3.}
+\label{tab:frozen-transfer-main}
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+& \multicolumn{2}{c}{Task 2} & \multicolumn{2}{c}{Task 3} \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Method & Full grid & Non-anchor & Full grid & Non-anchor \\
+\midrule
+WallPath-PI & 4.819 $\pm$ 0.006 & 4.839 $\pm$ 0.006 & 5.320 $\pm$ 0.018 & 5.340 $\pm$ 0.019 \\
+WallPath-RF & 5.240 $\pm$ 0.036 & 5.259 $\pm$ 0.036 & 6.300 $\pm$ 0.084 & 6.318 $\pm$ 0.083 \\
+WallPath-Calibrated & 5.134 $\pm$ 0.040 & 5.155 $\pm$ 0.040 & 6.276 $\pm$ 0.079 & 6.298 $\pm$ 0.079 \\
+Direct RF & 4.927 $\pm$ 0.003 & 4.946 $\pm$ 0.003 & 5.871 $\pm$ 0.019 & 5.890 $\pm$ 0.019 \\
+Direct ExtraTrees & 5.519 $\pm$ 0.043 & 5.536 $\pm$ 0.042 & 7.767 $\pm$ 0.097 & 7.780 $\pm$ 0.097 \\
+Multi-wall residual IDW & 5.627 $\pm$ 0.012 & 5.656 $\pm$ 0.012 & 5.856 $\pm$ 0.003 & 5.886 $\pm$ 0.003 \\
+Direct RF + cross-fitted bias & 4.797 $\pm$ 0.003 & 4.816 $\pm$ 0.003 & 5.402 $\pm$ 0.013 & 5.421 $\pm$ 0.013 \\
+Direct ExtraTrees + cross-fitted bias & 4.900 $\pm$ 0.003 & 4.918 $\pm$ 0.003 & 5.657 $\pm$ 0.020 & 5.674 $\pm$ 0.020 \\
+Log-distance residual ExtraTrees & \textbf{4.292 $\pm$ 0.002} & \textbf{4.313 $\pm$ 0.002} & \textbf{4.501 $\pm$ 0.005} & \textbf{4.523 $\pm$ 0.005} \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

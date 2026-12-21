@@ -1,0 +1,32 @@
+\begin{table*}[htbp]
+\centering
+\caption{Map-level offset and within-map error under frozen transfer at 1\% anchors, averaged over maps and the three anchor seeds. Offset is the squared mean error of a map and Within-map its error variance, which add up to its mean squared error. Mean error is prediction minus truth, so negative values mean underprediction. Share is the offset as a percentage of the mean squared error.}
+\label{tab:offset-decomposition}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lcccc@{}}
+\toprule
+Method & Mean error (dB) & Offset (dB$^2$) & Within-map (dB$^2$) & Share (\%) \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Task 2 (frequencies)}} \\
+Direct ExtraTrees & $-$2.07 & 13.94 & 30.30 & 31.5 \\
+WallPath-PI & $-$0.38 & 1.13 & 27.20 & 4.0 \\
+\addlinespace[3pt]
+Log-distance direct ExtraTrees & $-$3.24 & 31.72 & 28.12 & 53.0 \\
+Log-distance residual ExtraTrees & $-$0.11 & 0.24 & 21.72 & 1.1 \\
+\addlinespace[3pt]
+Direct RF & $-$0.82 & 2.48 & 28.08 & 8.1 \\
+WallPath-RF & $-$0.53 & 2.60 & 34.29 & 7.0 \\
+\midrule
+\multicolumn{5}{@{}l}{\emph{Task 3 (frequencies, antennas)}} \\
+Direct ExtraTrees & $-$4.92 & 47.39 & 37.74 & 55.7 \\
+WallPath-PI & $-$0.99 & 3.52 & 30.85 & 10.2 \\
+\addlinespace[3pt]
+Log-distance direct ExtraTrees & $-$7.76 & 108.14 & 39.70 & 73.1 \\
+Log-distance residual ExtraTrees & $-$0.30 & 0.35 & 22.96 & 1.5 \\
+\addlinespace[3pt]
+Direct RF & $-$2.00 & 8.48 & 34.41 & 19.8 \\
+WallPath-RF & $-$1.43 & 8.86 & 47.50 & 15.7 \\
+\bottomrule
+\end{tabular}
+\end{table*}

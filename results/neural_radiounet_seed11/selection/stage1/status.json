@@ -1,0 +1,7 @@
+{
+  "state": "training",
+  "stage": 1,
+  "epoch": 50,
+  "epochs": 50,
+  "seed": 11
+}

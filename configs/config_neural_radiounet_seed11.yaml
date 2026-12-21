@@ -1,0 +1,16 @@
+# RadioUNet-S: source-only epoch selection and the seed-11 fit.
+upstream_commit: 36ab70663443af615c37051ce97da14d04925c7a
+seeds: [11]
+anchor_rate: 0.01
+min_anchors: 16
+selection_epochs: 50
+selection_min_epochs: 10
+selection_patience: 10
+learning_rate: 0.0001
+lr_step: 30
+lr_gamma: 0.1
+crop_size: 256
+gain_reference_db: 160.0
+structural_scale: 255.0
+training_buildings: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+validation_buildings: [17, 18, 19, 20]

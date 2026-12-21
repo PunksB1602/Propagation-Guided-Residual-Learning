@@ -1,0 +1,180 @@
+{
+    "description": "Log-distance direct model (seeds 11, 22 and 33) and the model without wall inputs (seeds 22 and 33): 15 separate runs, in this order.",
+    "runs": [
+        {
+            "id": "direct_seed11_train",
+            "kind": "train",
+            "method": "logdistance_direct_extra",
+            "seed": 11,
+            "task": 1,
+            "config": "configs/config_phycom_logdistance_direct_seed11_r001.yaml",
+            "experiment_dir": "results/phycom_logdistance_direct_seed11_r001",
+            "comparator": "results/phycom_logdistance_residual_seed11_r001/run_1",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "direct_seed11_task2",
+            "kind": "transfer",
+            "method": "logdistance_direct_extra",
+            "seed": 11,
+            "task": 2,
+            "source_run": "results/phycom_logdistance_direct_seed11_r001/run_1",
+            "target_config": "configs/config_phycom_logdistance_direct_task2_transfer.yaml",
+            "out_dir": "results/phycom_logdistance_direct_transfer_task2_seed11_r001",
+            "comparator": "results/phycom_logdistance_transfer_task2_seed11_r001",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "direct_seed11_task3",
+            "kind": "transfer",
+            "method": "logdistance_direct_extra",
+            "seed": 11,
+            "task": 3,
+            "source_run": "results/phycom_logdistance_direct_seed11_r001/run_1",
+            "target_config": "configs/config_phycom_logdistance_direct_task3_transfer.yaml",
+            "out_dir": "results/phycom_logdistance_direct_transfer_task3_seed11_r001",
+            "comparator": "results/phycom_logdistance_transfer_task3_seed11_r001",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "direct_seed22_train",
+            "kind": "train",
+            "method": "logdistance_direct_extra",
+            "seed": 22,
+            "task": 1,
+            "config": "configs/config_phycom_logdistance_direct_seed22_r001.yaml",
+            "experiment_dir": "results/phycom_logdistance_direct_seed22_r001",
+            "comparator": "results/phycom_logdistance_residual_seed22_r001/run_1",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "direct_seed22_task2",
+            "kind": "transfer",
+            "method": "logdistance_direct_extra",
+            "seed": 22,
+            "task": 2,
+            "source_run": "results/phycom_logdistance_direct_seed22_r001/run_1",
+            "target_config": "configs/config_phycom_logdistance_direct_task2_transfer.yaml",
+            "out_dir": "results/phycom_logdistance_direct_transfer_task2_seed22_r001",
+            "comparator": "results/phycom_logdistance_transfer_task2_seed22_r001",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "direct_seed22_task3",
+            "kind": "transfer",
+            "method": "logdistance_direct_extra",
+            "seed": 22,
+            "task": 3,
+            "source_run": "results/phycom_logdistance_direct_seed22_r001/run_1",
+            "target_config": "configs/config_phycom_logdistance_direct_task3_transfer.yaml",
+            "out_dir": "results/phycom_logdistance_direct_transfer_task3_seed22_r001",
+            "comparator": "results/phycom_logdistance_transfer_task3_seed22_r001",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "direct_seed33_train",
+            "kind": "train",
+            "method": "logdistance_direct_extra",
+            "seed": 33,
+            "task": 1,
+            "config": "configs/config_phycom_logdistance_direct_seed33_r001.yaml",
+            "experiment_dir": "results/phycom_logdistance_direct_seed33_r001",
+            "comparator": "results/phycom_logdistance_residual_seed33_r001/run_1",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "direct_seed33_task2",
+            "kind": "transfer",
+            "method": "logdistance_direct_extra",
+            "seed": 33,
+            "task": 2,
+            "source_run": "results/phycom_logdistance_direct_seed33_r001/run_1",
+            "target_config": "configs/config_phycom_logdistance_direct_task2_transfer.yaml",
+            "out_dir": "results/phycom_logdistance_direct_transfer_task2_seed33_r001",
+            "comparator": "results/phycom_logdistance_transfer_task2_seed33_r001",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "direct_seed33_task3",
+            "kind": "transfer",
+            "method": "logdistance_direct_extra",
+            "seed": 33,
+            "task": 3,
+            "source_run": "results/phycom_logdistance_direct_seed33_r001/run_1",
+            "target_config": "configs/config_phycom_logdistance_direct_task3_transfer.yaml",
+            "out_dir": "results/phycom_logdistance_direct_transfer_task3_seed33_r001",
+            "comparator": "results/phycom_logdistance_transfer_task3_seed33_r001",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "nowall_seed22_train",
+            "kind": "train",
+            "method": "logdistance_residual_extra_no_wall",
+            "seed": 22,
+            "task": 1,
+            "config": "configs/config_phycom_logdistance_no_wall_seed22_r001.yaml",
+            "experiment_dir": "results/phycom_logdistance_no_wall_seed22_r001",
+            "comparator": "results/phycom_logdistance_residual_seed22_r001/run_1",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "nowall_seed22_task2",
+            "kind": "transfer",
+            "method": "logdistance_residual_extra_no_wall",
+            "seed": 22,
+            "task": 2,
+            "source_run": "results/phycom_logdistance_no_wall_seed22_r001/run_1",
+            "target_config": "configs/config_phycom_logdistance_task2_transfer.yaml",
+            "out_dir": "results/phycom_logdistance_no_wall_transfer_task2_seed22_r001",
+            "comparator": "results/phycom_logdistance_transfer_task2_seed22_r001",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "nowall_seed22_task3",
+            "kind": "transfer",
+            "method": "logdistance_residual_extra_no_wall",
+            "seed": 22,
+            "task": 3,
+            "source_run": "results/phycom_logdistance_no_wall_seed22_r001/run_1",
+            "target_config": "configs/config_phycom_logdistance_task3_transfer.yaml",
+            "out_dir": "results/phycom_logdistance_no_wall_transfer_task3_seed22_r001",
+            "comparator": "results/phycom_logdistance_transfer_task3_seed22_r001",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "nowall_seed33_train",
+            "kind": "train",
+            "method": "logdistance_residual_extra_no_wall",
+            "seed": 33,
+            "task": 1,
+            "config": "configs/config_phycom_logdistance_no_wall_seed33_r001.yaml",
+            "experiment_dir": "results/phycom_logdistance_no_wall_seed33_r001",
+            "comparator": "results/phycom_logdistance_residual_seed33_r001/run_1",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "nowall_seed33_task2",
+            "kind": "transfer",
+            "method": "logdistance_residual_extra_no_wall",
+            "seed": 33,
+            "task": 2,
+            "source_run": "results/phycom_logdistance_no_wall_seed33_r001/run_1",
+            "target_config": "configs/config_phycom_logdistance_task2_transfer.yaml",
+            "out_dir": "results/phycom_logdistance_no_wall_transfer_task2_seed33_r001",
+            "comparator": "results/phycom_logdistance_transfer_task2_seed33_r001",
+            "comparator_method": "logdistance_residual_extra"
+        },
+        {
+            "id": "nowall_seed33_task3",
+            "kind": "transfer",
+            "method": "logdistance_residual_extra_no_wall",
+            "seed": 33,
+            "task": 3,
+            "source_run": "results/phycom_logdistance_no_wall_seed33_r001/run_1",
+            "target_config": "configs/config_phycom_logdistance_task3_transfer.yaml",
+            "out_dir": "results/phycom_logdistance_no_wall_transfer_task3_seed33_r001",
+            "comparator": "results/phycom_logdistance_transfer_task3_seed33_r001",
+            "comparator_method": "logdistance_residual_extra"
+        }
+    ]
+}

@@ -1,0 +1,108 @@
+{
+  "purpose": "AEU qualitative-map generation from frozen Task-1-trained models",
+  "retrained": false,
+  "source_run": "C:\\Users\\Pankaj\\WallPath-PI\\results\\wallpath_pi_task1_final_seed11_r001\\run_1",
+  "target_config": "C:\\Users\\Pankaj\\WallPath-PI\\configs\\config_icassp2025_task3_transfer_unseen_buildings.yaml",
+  "target_csv": "C:\\Users\\Pankaj\\WallPath-PI\\data\\icassp2025_indoor_converted_task3_full\\val_split.csv",
+  "canonical_metrics": "C:\\Users\\Pankaj\\WallPath-PI\\results\\transfer_task1_to_task3_final_seed11_r001\\per_sample_metrics.csv",
+  "external_cache": "C:\\Users\\Pankaj\\WallPath-PI_AEU_qualitative_export_v1\\base_map_cache",
+  "sparse_rate": 0.01,
+  "sparse_seed": 11,
+  "npz_export_overridden_in_memory": true,
+  "canonical_config_modified": false,
+  "methods": [
+    "wallpath_extra",
+    "direct_rf_all_features"
+  ],
+  "models": {
+    "wallpath_extra": {
+      "path": "C:\\Users\\Pankaj\\WallPath-PI\\results\\wallpath_pi_task1_final_seed11_r001\\run_1\\models\\wallpath_extra_rate_0p01_seed_11.joblib",
+      "size_bytes": 889641390,
+      "feature_count": 27,
+      "sparse_rate": 0.01,
+      "sparse_seed": 11
+    },
+    "direct_rf_all_features": {
+      "path": "C:\\Users\\Pankaj\\WallPath-PI\\results\\wallpath_pi_task1_final_seed11_r001\\run_1\\models\\direct_rf_all_features_rate_0p01_seed_11.joblib",
+      "size_bytes": 659954870,
+      "feature_count": 27,
+      "sparse_rate": 0.01,
+      "sparse_seed": 11
+    }
+  },
+  "selection_rule": "Lower median paired RMSE-difference case within each predefined Task 3 condition",
+  "selected_cases": [
+    {
+      "condition": "Source-like",
+      "selection_rule": "lower median paired RMSE difference",
+      "sample_index": 36,
+      "scene_id": "B21",
+      "sample_id": "B21_Ant1_f1_S36"
+    },
+    {
+      "condition": "Frequency shift",
+      "selection_rule": "lower median paired RMSE difference",
+      "sample_index": 1197,
+      "scene_id": "B22",
+      "sample_id": "B22_Ant1_f2_S37"
+    },
+    {
+      "condition": "Additional antennas",
+      "selection_rule": "lower median paired RMSE difference",
+      "sample_index": 3093,
+      "scene_id": "B23",
+      "sample_id": "B23_Ant5_f1_S3"
+    }
+  ],
+  "variable_shapes": true,
+  "sample_shapes": {
+    "B21_Ant1_f1_S36": [
+      101,
+      170
+    ],
+    "B22_Ant1_f2_S37": [
+      132,
+      400
+    ],
+    "B23_Ant5_f1_S3": [
+      310,
+      610
+    ]
+  },
+  "metric_tolerance": 1e-06,
+  "maximum_absolute_differences": {
+    "anchor_count": 0.0,
+    "valid_count": 0.0,
+    "mw_anchor_count": 0.0,
+    "mw_design_rank": 0.0,
+    "rmse": 4.440892098500626e-16,
+    "mae": 0.0,
+    "median_ae": 0.0,
+    "p90_ae": 4.440892098500626e-16,
+    "p95_ae": 0.0,
+    "bias_db": 8.933825901280557e-17,
+    "std_error_db": 8.881784197001252e-16,
+    "count": 0.0,
+    "los_rmse": 0.0,
+    "nlos_rmse": 4.440892098500626e-16,
+    "high_wall_rmse": 4.440892098500626e-16,
+    "unclipped_rmse": 4.440892098500626e-16,
+    "unclipped_count": 0.0,
+    "clipped_pixel_fraction": 0.0,
+    "non_anchor_rmse": 0.0,
+    "non_anchor_mae": 4.440892098500626e-16,
+    "non_anchor_p90_ae": 0.0,
+    "non_anchor_count": 0.0,
+    "non_anchor_los_rmse": 2.220446049250313e-16,
+    "non_anchor_nlos_rmse": 0.0,
+    "free_space_rmse": 4.440892098500626e-16,
+    "free_space_mae": 0.0,
+    "free_space_p90_ae": 8.881784197001252e-16,
+    "free_space_count": 0.0,
+    "wall_region_rmse": 8.881784197001252e-16
+  },
+  "outputs": {
+    "npz": "C:\\Users\\Pankaj\\WallPath-PI_AEU_qualitative_export_v1\\selected_task3_cases.npz",
+    "validation_csv": "C:\\Users\\Pankaj\\WallPath-PI_AEU_qualitative_export_v1\\selected_case_validation.csv"
+  }
+}

@@ -1,0 +1,507 @@
+table,method,task,metric,mean,sd
+transfer_main,log_distance,1,rmse,7.468104951394664,0.0012684913107422926
+transfer_main,log_distance,2,rmse,10.865385433615982,0.0021057828255806057
+transfer_main,log_distance,3,rmse,11.500331707667135,0.0006084331629254159
+transfer_main,multi_wall,1,rmse,5.953767434508698,0.00900629442943168
+transfer_main,multi_wall,2,rmse,9.338318805364434,0.006698824730034038
+transfer_main,multi_wall,3,rmse,10.152365684978307,0.0011542584191070496
+transfer_main,multi_wall_residual_idw,1,rmse,3.6814158829484946,0.021670988850629076
+transfer_main,multi_wall_residual_idw,2,rmse,5.627272420473937,0.011765152505254485
+transfer_main,multi_wall_residual_idw,3,rmse,5.856084536283267,0.0030150775077580293
+transfer_main,direct_rf_all_features,1,rmse,2.889811413948753,0.008582023326321258
+transfer_main,direct_rf_all_features,2,rmse,4.926945471989318,0.0031887304944498143
+transfer_main,direct_rf_all_features,3,rmse,5.87137606037811,0.018582973915751297
+transfer_main,direct_extra_all_features,1,rmse,2.878376063542406,0.014894921009824933
+transfer_main,direct_extra_all_features,2,rmse,5.519287731259262,0.04257826973550063
+transfer_main,direct_extra_all_features,3,rmse,7.766873655307646,0.097400652185263
+transfer_main,direct_rf_all_features_bias_crossfit,2,rmse,4.79659618668379,0.0031344571440345
+transfer_main,direct_rf_all_features_bias_crossfit,3,rmse,5.40205610576064,0.0129500992954732
+transfer_main,direct_extra_all_features_bias_crossfit,2,rmse,4.90045375410795,0.0032274218468246
+transfer_main,direct_extra_all_features_bias_crossfit,3,rmse,5.65723342699192,0.020148961748756
+transfer_main,wallpath_extra,1,rmse,2.967056477071201,0.007625587929669138
+transfer_main,wallpath_extra,2,rmse,4.818543626874059,0.005828333445795047
+transfer_main,wallpath_extra,3,rmse,5.319527300434668,0.018495080070250303
+transfer_main,wallpath_rf,1,rmse,2.997623739146686,0.016388832253213786
+transfer_main,wallpath_rf,2,rmse,5.24027438209749,0.03567289995943598
+transfer_main,wallpath_rf,3,rmse,6.300267070223968,0.08360160572756772
+transfer_main,wallpath_calibrated,1,rmse,3.018571838160496,0.013946821831513054
+transfer_main,wallpath_calibrated,2,rmse,5.133976865215724,0.04014570847319398
+transfer_main,wallpath_calibrated,3,rmse,6.276470450031723,0.07942630059807454
+transfer_main,logdistance_direct_extra,1,rmse,2.642840907180458,0.005733913600020072
+transfer_main,logdistance_direct_extra,2,rmse,6.01593499902079,0.15669669454160998
+transfer_main,logdistance_direct_extra,3,rmse,10.075643621789562,0.31248663469838267
+transfer_main,logdistance_residual_extra,1,rmse,2.6652161858459587,0.009804163131717156
+transfer_main,logdistance_residual_extra,2,rmse,4.292442352933718,0.0017110916978528476
+transfer_main,logdistance_residual_extra,3,rmse,4.50146883433126,0.004625393230565059
+transfer_main,logdistance_residual_extra_no_wall,1,rmse,2.7935207796863453,0.009207714324400422
+transfer_main,logdistance_residual_extra_no_wall,2,rmse,4.424431161551161,0.0026476990656051228
+transfer_main,logdistance_residual_extra_no_wall,3,rmse,4.563471900707781,0.005562738547150125
+transfer_main,log_distance,1,non_anchor_rmse,7.468818544165845,0.0013140097039093708
+transfer_main,log_distance,2,non_anchor_rmse,10.866285128383552,0.0021229115598488607
+transfer_main,log_distance,3,non_anchor_rmse,11.50118153929317,0.0006156211529165073
+transfer_main,multi_wall,1,non_anchor_rmse,5.955708636586933,0.009181401153880655
+transfer_main,multi_wall,2,non_anchor_rmse,9.340609286390235,0.006548343027531279
+transfer_main,multi_wall,3,non_anchor_rmse,10.154442357271554,0.001199832396258081
+transfer_main,multi_wall_residual_idw,1,non_anchor_rmse,3.6999845954287807,0.021780172552001483
+transfer_main,multi_wall_residual_idw,2,non_anchor_rmse,5.655655562510223,0.01182446043012473
+transfer_main,multi_wall_residual_idw,3,non_anchor_rmse,5.885621317549332,0.0030302833886603304
+transfer_main,direct_rf_all_features,1,non_anchor_rmse,2.9025552276832385,0.008614578843444774
+transfer_main,direct_rf_all_features,2,non_anchor_rmse,4.946017230861866,0.003384774090528876
+transfer_main,direct_rf_all_features,3,non_anchor_rmse,5.889766651233081,0.018988795902876172
+transfer_main,direct_extra_all_features,1,non_anchor_rmse,2.890518308302202,0.01490406349274539
+transfer_main,direct_extra_all_features,2,non_anchor_rmse,5.535667449609324,0.04223195116554531
+transfer_main,direct_extra_all_features,3,non_anchor_rmse,7.780186616367295,0.09701962864301085
+transfer_main,direct_rf_all_features_bias_crossfit,2,non_anchor_rmse,4.8160073851521,0.0030361209022661
+transfer_main,direct_rf_all_features_bias_crossfit,3,non_anchor_rmse,5.42136464139878,0.0130737120067637
+transfer_main,direct_extra_all_features_bias_crossfit,2,non_anchor_rmse,4.91826894169181,0.0034288079468662
+transfer_main,direct_extra_all_features_bias_crossfit,3,non_anchor_rmse,5.67392307539708,0.0201060410662116
+transfer_main,wallpath_extra,1,non_anchor_rmse,2.981252636664932,0.007629618660970707
+transfer_main,wallpath_extra,2,non_anchor_rmse,4.83937046317408,0.006008243203387256
+transfer_main,wallpath_extra,3,non_anchor_rmse,5.34023569856537,0.018510868597771096
+transfer_main,wallpath_rf,1,non_anchor_rmse,3.01183102441815,0.016433939770077625
+transfer_main,wallpath_rf,2,non_anchor_rmse,5.259471184913189,0.03567946170550732
+transfer_main,wallpath_rf,3,non_anchor_rmse,6.317996640204416,0.08321856497220977
+transfer_main,wallpath_calibrated,1,non_anchor_rmse,3.0320333212565713,0.013904401639364555
+transfer_main,wallpath_calibrated,2,non_anchor_rmse,5.155069465748057,0.0402341143681845
+transfer_main,wallpath_calibrated,3,non_anchor_rmse,6.298241227497286,0.07948342277759098
+transfer_main,logdistance_direct_extra,1,non_anchor_rmse,2.6543028767068626,0.005783448974657855
+transfer_main,logdistance_direct_extra,2,non_anchor_rmse,6.030643041422799,0.15623777179658715
+transfer_main,logdistance_direct_extra,3,non_anchor_rmse,10.086373421979927,0.3120531188959769
+transfer_main,logdistance_residual_extra,1,non_anchor_rmse,2.6781861143288843,0.009843417039310272
+transfer_main,logdistance_residual_extra,2,non_anchor_rmse,4.312882927172268,0.0016908102462328694
+transfer_main,logdistance_residual_extra,3,non_anchor_rmse,4.522691840933742,0.00460219715779157
+transfer_main,logdistance_residual_extra_no_wall,1,non_anchor_rmse,2.8073117308035687,0.009249005574794411
+transfer_main,logdistance_residual_extra_no_wall,2,non_anchor_rmse,4.445803366714028,0.0026472147504286244
+transfer_main,logdistance_residual_extra_no_wall,3,non_anchor_rmse,4.585425805229581,0.0055966346836217404
+residual_effect,"ExtraTrees, multi-wall prior",1,direct_rmse,2.878376063542406,
+residual_effect,"ExtraTrees, multi-wall prior",1,residual_rmse,2.967056477071201,
+residual_effect,"ExtraTrees, multi-wall prior",1,change_percent,3.080918252900445,
+residual_effect,"ExtraTrees, multi-wall prior",2,direct_rmse,5.519287731259262,
+residual_effect,"ExtraTrees, multi-wall prior",2,residual_rmse,4.818543626874059,
+residual_effect,"ExtraTrees, multi-wall prior",2,change_percent,-12.696277826148474,
+residual_effect,"ExtraTrees, multi-wall prior",3,direct_rmse,7.766873655307646,
+residual_effect,"ExtraTrees, multi-wall prior",3,residual_rmse,5.319527300434668,
+residual_effect,"ExtraTrees, multi-wall prior",3,change_percent,-31.510057501714805,
+residual_effect,"ExtraTrees, log-distance prior",1,direct_rmse,2.642840907180458,
+residual_effect,"ExtraTrees, log-distance prior",1,residual_rmse,2.6652161858459587,
+residual_effect,"ExtraTrees, log-distance prior",1,change_percent,0.8466373668088861,
+residual_effect,"ExtraTrees, log-distance prior",2,direct_rmse,6.01593499902079,
+residual_effect,"ExtraTrees, log-distance prior",2,residual_rmse,4.292442352933718,
+residual_effect,"ExtraTrees, log-distance prior",2,change_percent,-28.648791025295385,
+residual_effect,"ExtraTrees, log-distance prior",3,direct_rmse,10.075643621789562,
+residual_effect,"ExtraTrees, log-distance prior",3,residual_rmse,4.50146883433126,
+residual_effect,"ExtraTrees, log-distance prior",3,change_percent,-55.323262678759356,
+residual_effect,"Random forest, multi-wall prior",1,direct_rmse,2.889811413948753,
+residual_effect,"Random forest, multi-wall prior",1,residual_rmse,2.997623739146686,
+residual_effect,"Random forest, multi-wall prior",1,change_percent,3.730773734145302,
+residual_effect,"Random forest, multi-wall prior",2,direct_rmse,4.926945471989318,
+residual_effect,"Random forest, multi-wall prior",2,residual_rmse,5.24027438209749,
+residual_effect,"Random forest, multi-wall prior",2,change_percent,6.359496200830931,
+residual_effect,"Random forest, multi-wall prior",3,direct_rmse,5.87137606037811,
+residual_effect,"Random forest, multi-wall prior",3,residual_rmse,6.300267070223968,
+residual_effect,"Random forest, multi-wall prior",3,change_percent,7.304778393265402,
+residual_effect,"U-Net, multi-wall prior",1,direct_rmse,2.16169909359665,
+residual_effect,"U-Net, multi-wall prior",1,residual_rmse,2.08496763884914,
+residual_effect,"U-Net, multi-wall prior",1,change_percent,-3.549589994962881,
+residual_effect,"U-Net, multi-wall prior",2,direct_rmse,5.15581981702091,
+residual_effect,"U-Net, multi-wall prior",2,residual_rmse,3.7250129046818,
+residual_effect,"U-Net, multi-wall prior",2,change_percent,-27.751297817188767,
+residual_effect,"U-Net, multi-wall prior",3,direct_rmse,6.59006105485485,
+residual_effect,"U-Net, multi-wall prior",3,residual_rmse,4.07748868112776,
+residual_effect,"U-Net, multi-wall prior",3,change_percent,-38.12669340712854,
+neural,WallPath-PI,1,rmse,2.9670564770712,
+neural,WallPath-PI,2,rmse,4.81854362687406,
+neural,WallPath-PI,3,rmse,5.31952730043467,
+neural,Direct U-Net,1,rmse,2.16169909359665,
+neural,Direct U-Net,2,rmse,5.15581981702091,
+neural,Direct U-Net,3,rmse,6.59006105485485,
+neural,Direct U-Net + anchor bias,1,rmse,2.15588531261878,
+neural,Direct U-Net + anchor bias,2,rmse,4.40075016974955,
+neural,Direct U-Net + anchor bias,3,rmse,4.96875764823958,
+neural,Residual U-Net,1,rmse,2.08496763884914,
+neural,Residual U-Net,2,rmse,3.7250129046818,
+neural,Residual U-Net,3,rmse,4.07748868112776,
+neural,RadioUNet-S,1,rmse,2.58371381719929,
+neural,RadioUNet-S,2,rmse,4.29264171598401,
+neural,RadioUNet-S,3,rmse,4.60695533172929,
+neural,WallPath-PI,1,non_anchor_rmse,2.98125263666493,
+neural,WallPath-PI,2,non_anchor_rmse,4.83937046317408,
+neural,WallPath-PI,3,non_anchor_rmse,5.34023569856537,
+neural,Direct U-Net,1,non_anchor_rmse,2.16842250409632,
+neural,Direct U-Net,2,non_anchor_rmse,5.16550089716431,
+neural,Direct U-Net,3,non_anchor_rmse,6.5999024056713,
+neural,Direct U-Net + anchor bias,1,non_anchor_rmse,2.16277449257122,
+neural,Direct U-Net + anchor bias,2,non_anchor_rmse,4.41116667756437,
+neural,Direct U-Net + anchor bias,3,non_anchor_rmse,4.97959298641944,
+neural,Residual U-Net,1,non_anchor_rmse,2.07238673711458,
+neural,Residual U-Net,2,non_anchor_rmse,3.72481350276309,
+neural,Residual U-Net,3,non_anchor_rmse,4.08033846231575,
+neural,RadioUNet-S,1,non_anchor_rmse,2.59530248105255,
+neural,RadioUNet-S,2,non_anchor_rmse,4.30889531584188,
+neural,RadioUNet-S,3,non_anchor_rmse,4.62327449819824,
+offset_decomposition,direct_extra_all_features,2,mean_error,-2.0745883506101026,
+offset_decomposition,direct_extra_all_features,2,offset_sq,13.938716236977138,
+offset_decomposition,direct_extra_all_features,2,within_var,30.301835150754272,
+offset_decomposition,direct_extra_all_features,2,mse,44.24055135358435,
+offset_decomposition,direct_extra_all_features,2,share,31.506651274697166,
+offset_decomposition,wallpath_extra,2,mean_error,-0.3809728563600996,
+offset_decomposition,wallpath_extra,2,offset_sq,1.1302074916415004,
+offset_decomposition,wallpath_extra,2,within_var,27.200160136209632,
+offset_decomposition,wallpath_extra,2,mse,28.330367637617925,
+offset_decomposition,wallpath_extra,2,share,3.9893851929431947,
+offset_decomposition,logdistance_direct_extra,2,mean_error,-3.23944497361007,
+offset_decomposition,logdistance_direct_extra,2,offset_sq,31.71594773970856,
+offset_decomposition,logdistance_direct_extra,2,within_var,28.11728778281173,
+offset_decomposition,logdistance_direct_extra,2,mse,59.83323560027327,
+offset_decomposition,logdistance_direct_extra,2,share,53.00724157990164,
+offset_decomposition,logdistance_residual_extra,2,mean_error,-0.10589255357788513,
+offset_decomposition,logdistance_residual_extra,2,offset_sq,0.24080469862342002,
+offset_decomposition,logdistance_residual_extra,2,within_var,21.72271808958816,
+offset_decomposition,logdistance_residual_extra,2,mse,21.96352283203271,
+offset_decomposition,logdistance_residual_extra,2,share,1.0963846759237472,
+offset_decomposition,direct_rf_all_features,2,mean_error,-0.8151422686866782,
+offset_decomposition,direct_rf_all_features,2,offset_sq,2.4789806757447472,
+offset_decomposition,direct_rf_all_features,2,within_var,28.080630071359753,
+offset_decomposition,direct_rf_all_features,2,mse,30.559610618055732,
+offset_decomposition,direct_rf_all_features,2,share,8.111951119822434,
+offset_decomposition,wallpath_rf,2,mean_error,-0.5254187197814268,
+offset_decomposition,wallpath_rf,2,offset_sq,2.6007950101401094,
+offset_decomposition,wallpath_rf,2,within_var,34.29208124657088,
+offset_decomposition,wallpath_rf,2,mse,36.89287628300616,
+offset_decomposition,wallpath_rf,2,share,7.049585915148895,
+offset_decomposition,direct_extra_all_features,3,mean_error,-4.916036085548202,
+offset_decomposition,direct_extra_all_features,3,offset_sq,47.39119854190726,
+offset_decomposition,direct_extra_all_features,3,within_var,37.73565306613373,
+offset_decomposition,direct_extra_all_features,3,mse,85.12685167155237,
+offset_decomposition,direct_extra_all_features,3,share,55.671268949024714,
+offset_decomposition,wallpath_extra,3,mean_error,-0.9928605422280803,
+offset_decomposition,wallpath_extra,3,offset_sq,3.5223200724697312,
+offset_decomposition,wallpath_extra,3,within_var,30.85355452073596,
+offset_decomposition,wallpath_extra,3,mse,34.375874555530785,
+offset_decomposition,wallpath_extra,3,share,10.246488614507177,
+offset_decomposition,logdistance_direct_extra,3,mean_error,-7.762403915467895,
+offset_decomposition,logdistance_direct_extra,3,offset_sq,108.14182274806926,
+offset_decomposition,logdistance_direct_extra,3,within_var,39.7041742170736,
+offset_decomposition,logdistance_direct_extra,3,mse,147.84599723709098,
+offset_decomposition,logdistance_direct_extra,3,share,73.14491076457706,
+offset_decomposition,logdistance_residual_extra,3,mean_error,-0.2960453047627158,
+offset_decomposition,logdistance_residual_extra,3,offset_sq,0.3514110753713745,
+offset_decomposition,logdistance_residual_extra,3,within_var,22.958320142542377,
+offset_decomposition,logdistance_residual_extra,3,mse,23.309731241097392,
+offset_decomposition,logdistance_residual_extra,3,share,1.5075724028589466,
+offset_decomposition,direct_rf_all_features,3,mean_error,-2.003682541987358,
+offset_decomposition,direct_rf_all_features,3,offset_sq,8.480641141725625,
+offset_decomposition,direct_rf_all_features,3,within_var,34.40596279590571,
+offset_decomposition,direct_rf_all_features,3,mse,42.88660389600393,
+offset_decomposition,direct_rf_all_features,3,share,19.774569145858226,
+offset_decomposition,wallpath_rf,3,mean_error,-1.4306676316009241,
+offset_decomposition,wallpath_rf,3,offset_sq,8.857882114221448,
+offset_decomposition,wallpath_rf,3,within_var,47.50461039594078,
+offset_decomposition,wallpath_rf,3,mse,56.36249249302739,
+offset_decomposition,wallpath_rf,3,share,15.715916245750236,
+contrasts,C1_residual_vs_direct_target,1,rmse_diff,-0.0223752786655004,
+contrasts,C1_residual_vs_direct_target,2,rmse_diff,1.7234926460870714,
+contrasts,C1_residual_vs_direct_target,3,rmse_diff,5.574174787458303,
+contrasts,C2_logdistance_table_vs_full_table_direct,1,rmse_diff,0.2355351563619473,
+contrasts,C2_logdistance_table_vs_full_table_direct,2,rmse_diff,-0.4966472677615262,
+contrasts,C2_logdistance_table_vs_full_table_direct,3,rmse_diff,-2.308769966481917,
+contrasts,C3_with_vs_without_explicit_wall_inputs,1,rmse_diff,0.1283045938403866,
+contrasts,C3_with_vs_without_explicit_wall_inputs,2,rmse_diff,0.1319888086174429,
+contrasts,C3_with_vs_without_explicit_wall_inputs,3,rmse_diff,0.0620030663765212,
+contrasts,C4_no_wall_vs_wallpath_pi,1,rmse_diff,0.1735356973848556,
+contrasts,C4_no_wall_vs_wallpath_pi,2,rmse_diff,0.3941124653228983,
+contrasts,C4_no_wall_vs_wallpath_pi,3,rmse_diff,0.7560553997268868,
+contrasts,C5_no_wall_vs_direct_extratrees,1,rmse_diff,0.0848552838560603,
+contrasts,C5_no_wall_vs_direct_extratrees,2,rmse_diff,1.094856569708102,
+contrasts,C5_no_wall_vs_direct_extratrees,3,rmse_diff,3.203401754599865,
+contrasts,C6_no_wall_vs_direct_rf,1,rmse_diff,0.0962906342624079,
+contrasts,C6_no_wall_vs_direct_rf,2,rmse_diff,0.5025143104381572,
+contrasts,C6_no_wall_vs_direct_rf,3,rmse_diff,1.307904159670329,
+buildings,wallpath_extra|direct_extra_all_features,2,mean_difference_db,0.7007441043852037,
+buildings,wallpath_extra|direct_extra_all_features,2,ci95_lower_db,0.26955994713249715,
+buildings,wallpath_extra|direct_extra_all_features,2,ci95_upper_db,1.3188513024199298,
+buildings,wallpath_extra|direct_extra_all_features,2,omit_one_min_db,0.39895831427652134,
+buildings,wallpath_extra|direct_extra_all_features,2,omit_one_max_db,0.8514816500257858,
+buildings,wallpath_extra|direct_extra_all_features,2,map_win_percent,60.66666666666667,
+buildings,wallpath_extra|direct_extra_all_features,2,positive_buildings,5.0,
+buildings,wallpath_extra|direct_extra_all_features,3,mean_difference_db,2.4473463548729786,
+buildings,wallpath_extra|direct_extra_all_features,3,ci95_lower_db,1.7703383742992589,
+buildings,wallpath_extra|direct_extra_all_features,3,ci95_upper_db,3.4866997298642066,
+buildings,wallpath_extra|direct_extra_all_features,3,omit_one_min_db,1.940923965235772,
+buildings,wallpath_extra|direct_extra_all_features,3,omit_one_max_db,2.666371760910031,
+buildings,wallpath_extra|direct_extra_all_features,3,map_win_percent,93.00900900900902,
+buildings,wallpath_extra|direct_extra_all_features,3,positive_buildings,5.0,
+buildings,logdistance_residual_extra|logdistance_direct_extra,2,mean_difference_db,1.7234926460870714,
+buildings,logdistance_residual_extra|logdistance_direct_extra,2,ci95_lower_db,0.9586112809668834,
+buildings,logdistance_residual_extra|logdistance_direct_extra,2,ci95_upper_db,2.812913196106081,
+buildings,logdistance_residual_extra|logdistance_direct_extra,2,omit_one_min_db,1.1944305761007228,
+buildings,logdistance_residual_extra|logdistance_direct_extra,2,omit_one_max_db,1.972457144749239,
+buildings,logdistance_residual_extra|logdistance_direct_extra,2,map_win_percent,74.93333333333332,
+buildings,logdistance_residual_extra|logdistance_direct_extra,2,positive_buildings,5.0,
+buildings,logdistance_residual_extra|logdistance_direct_extra,3,mean_difference_db,5.574174787458303,
+buildings,logdistance_residual_extra|logdistance_direct_extra,3,ci95_lower_db,4.438671237050515,
+buildings,logdistance_residual_extra|logdistance_direct_extra,3,ci95_upper_db,7.261767708089452,
+buildings,logdistance_residual_extra|logdistance_direct_extra,3,omit_one_min_db,4.738568525920549,
+buildings,logdistance_residual_extra|logdistance_direct_extra,3,omit_one_max_db,5.94919736224827,
+buildings,logdistance_residual_extra|logdistance_direct_extra,3,map_win_percent,96.55855855855856,
+buildings,logdistance_residual_extra|logdistance_direct_extra,3,positive_buildings,5.0,
+buildings,wallpath_extra|direct_rf_all_features,2,mean_difference_db,0.10840184511525905,
+buildings,wallpath_extra|direct_rf_all_features,2,ci95_lower_db,0.0005423665780214,
+buildings,wallpath_extra|direct_rf_all_features,2,ci95_upper_db,0.2248058506574,
+buildings,wallpath_extra|direct_rf_all_features,2,omit_one_min_db,0.05606288783431952,
+buildings,wallpath_extra|direct_rf_all_features,2,omit_one_max_db,0.15252250678934834,
+buildings,wallpath_extra|direct_rf_all_features,2,map_win_percent,49.86666666666667,
+buildings,wallpath_extra|direct_rf_all_features,2,positive_buildings,4.0,
+buildings,wallpath_extra|direct_rf_all_features,3,mean_difference_db,0.5518487599434418,
+buildings,wallpath_extra|direct_rf_all_features,3,ci95_lower_db,0.3555008646425082,
+buildings,wallpath_extra|direct_rf_all_features,3,ci95_upper_db,0.7576620798162015,
+buildings,wallpath_extra|direct_rf_all_features,3,omit_one_min_db,0.4590804303523087,
+buildings,wallpath_extra|direct_rf_all_features,3,omit_one_max_db,0.6196769971361477,
+buildings,wallpath_extra|direct_rf_all_features,3,map_win_percent,87.27927927927928,
+buildings,wallpath_extra|direct_rf_all_features,3,positive_buildings,5.0,
+robustness,rate,2,rmse_0.005,5.42883562541639,
+robustness,rate,2,rmse_0.01,4.81854362687406,
+robustness,rate,2,rmse_0.05,3.93246171385677,
+robustness,rate,3,rmse_0.005,5.94587643578381,
+robustness,rate,3,rmse_0.01,5.31952730043467,
+robustness,rate,3,rmse_0.05,4.48728343537507,
+robustness,noise,2,rmse_0,4.81854362687406,
+robustness,noise,2,rmse_1,4.85232326520491,
+robustness,noise,2,rmse_2,4.94849606992691,
+robustness,noise,2,rmse_4,5.27529328807107,
+robustness,noise,3,rmse_0,5.29924286707537,
+robustness,noise,3,rmse_1,5.32882137289909,
+robustness,noise,3,rmse_2,5.41455101874984,
+robustness,noise,3,rmse_4,5.71285068038552,
+S_control_metrics,log_distance,1,mae,6.008945845603943,0.0040216027065224
+S_control_metrics,log_distance,2,mae,8.819427943441603,0.0041367460881606
+S_control_metrics,log_distance,3,mae,9.366776818212443,0.0011147006925869
+S_control_metrics,direct_rf_all_features,1,mae,1.8977019735972087,0.0042484491249011
+S_control_metrics,direct_rf_all_features,2,mae,3.427397393650479,0.005874679503083
+S_control_metrics,direct_rf_all_features,3,mae,4.31425079904161,0.0174429928514298
+S_control_metrics,direct_extra_all_features,1,mae,1.9084237107435864,0.0097153462817652
+S_control_metrics,direct_extra_all_features,2,mae,4.024926814317703,0.0440451358302464
+S_control_metrics,direct_extra_all_features,3,mae,6.197032780557781,0.1109069126764485
+S_control_metrics,wallpath_extra,1,mae,1.9211883625984196,0.0057432162726841
+S_control_metrics,wallpath_extra,2,mae,3.2537590808338592,0.0055126853544312
+S_control_metrics,wallpath_extra,3,mae,3.7353929663957417,0.0187702172335463
+S_control_metrics,logdistance_direct_extra,1,mae,1.7431583480834962,0.0035748602734854
+S_control_metrics,logdistance_direct_extra,2,mae,4.625730858590868,0.1586798544800727
+S_control_metrics,logdistance_direct_extra,3,mae,8.496112704620705,0.3384598629467004
+S_control_metrics,logdistance_residual_extra,1,mae,1.7488342655499778,0.0050295678920318
+S_control_metrics,logdistance_residual_extra,2,mae,2.8535691199302677,0.003531396133798
+S_control_metrics,logdistance_residual_extra,3,mae,3.034476590314069,0.005432077390656
+S_control_metrics,logdistance_residual_extra_no_wall,1,mae,1.837248999039332,0.0058742344831292
+S_control_metrics,logdistance_residual_extra_no_wall,2,mae,2.936703430997001,0.006669230875409
+S_control_metrics,logdistance_residual_extra_no_wall,3,mae,3.065064921311072,0.0077218107813052
+S_control_metrics,log_distance,1,non_anchor_mae,6.009423844973246,0.0037830848935751
+S_control_metrics,log_distance,2,non_anchor_mae,8.820099964459738,0.0040904262602358
+S_control_metrics,log_distance,3,non_anchor_mae,9.367372322998962,0.0010818528135374
+S_control_metrics,direct_rf_all_features,1,non_anchor_mae,1.9108931663036344,0.0042284251500621
+S_control_metrics,direct_rf_all_features,2,non_anchor_mae,3.4476310907734766,0.0059064162969712
+S_control_metrics,direct_rf_all_features,3,non_anchor_mae,4.333667602163177,0.0175900348130045
+S_control_metrics,direct_extra_all_features,1,non_anchor_mae,1.9205428655147552,0.0096374309336875
+S_control_metrics,direct_extra_all_features,2,non_anchor_mae,4.040439344962437,0.0435522069925194
+S_control_metrics,direct_extra_all_features,3,non_anchor_mae,6.208364002908673,0.1104823902364707
+S_control_metrics,wallpath_extra,1,non_anchor_mae,1.9369997098445888,0.0056748149570723
+S_control_metrics,wallpath_extra,2,non_anchor_mae,3.2771671765910253,0.0055994663771539
+S_control_metrics,wallpath_extra,3,non_anchor_mae,3.758976288138925,0.0188439308816591
+S_control_metrics,logdistance_direct_extra,1,non_anchor_mae,1.7542113967736563,0.0036056427518398
+S_control_metrics,logdistance_direct_extra,2,non_anchor_mae,4.638237226724624,0.1581500085962198
+S_control_metrics,logdistance_direct_extra,3,non_anchor_mae,8.50504026156288,0.3378999041839201
+S_control_metrics,logdistance_residual_extra,1,non_anchor_mae,1.7632901528676352,0.0050629971294481
+S_control_metrics,logdistance_residual_extra,2,non_anchor_mae,2.8764116220474243,0.0035639100283973
+S_control_metrics,logdistance_residual_extra,3,non_anchor_mae,3.0583862304150524,0.0055052900052574
+S_control_metrics,logdistance_residual_extra_no_wall,1,non_anchor_mae,1.8531367700894672,0.0059542863767734
+S_control_metrics,logdistance_residual_extra_no_wall,2,non_anchor_mae,2.9612682222790188,0.0068431110290832
+S_control_metrics,logdistance_residual_extra_no_wall,3,non_anchor_mae,3.090538219589371,0.0079342232701454
+S_control_metrics,log_distance,1,p90_ae,12.126271357218425,0.0025584214481172
+S_control_metrics,log_distance,2,p90_ae,17.595527470058865,0.0125409602608401
+S_control_metrics,log_distance,3,p90_ae,18.594711111887797,0.0033746687629636
+S_control_metrics,direct_rf_all_features,1,p90_ae,4.775869000116984,0.0156264324374674
+S_control_metrics,direct_rf_all_features,2,p90_ae,8.272061554378933,0.0088031025658607
+S_control_metrics,direct_rf_all_features,3,p90_ae,9.803031943553204,0.0296310991927664
+S_control_metrics,direct_extra_all_features,1,p90_ae,4.7805582447052,0.0298739033620416
+S_control_metrics,direct_extra_all_features,2,p90_ae,9.249071926116942,0.0723362855644511
+S_control_metrics,direct_extra_all_features,3,p90_ae,12.562371578689095,0.1372879684461493
+S_control_metrics,wallpath_extra,1,p90_ae,4.808398335774739,0.0160852417414897
+S_control_metrics,wallpath_extra,2,p90_ae,7.978105586369832,0.006839437240051
+S_control_metrics,wallpath_extra,3,p90_ae,8.804805737343637,0.0286405637049399
+S_control_metrics,logdistance_direct_extra,1,p90_ae,4.459688857396444,0.0128174779884493
+S_control_metrics,logdistance_direct_extra,2,p90_ae,9.720287652863396,0.2448477637182618
+S_control_metrics,logdistance_direct_extra,3,p90_ae,15.35552326268262,0.3673813503457282
+S_control_metrics,logdistance_residual_extra,1,p90_ae,4.5044048248926805,0.0185713753258563
+S_control_metrics,logdistance_residual_extra,2,p90_ae,7.2019775791168215,0.0068596326154489
+S_control_metrics,logdistance_residual_extra,3,p90_ae,7.511685351580829,0.0064909270713542
+S_control_metrics,logdistance_residual_extra_no_wall,1,p90_ae,4.736301266988118,0.0201931511310912
+S_control_metrics,logdistance_residual_extra_no_wall,2,p90_ae,7.449345117145114,0.0082104713478353
+S_control_metrics,logdistance_residual_extra_no_wall,3,p90_ae,7.637976509343396,0.0108362652714094
+S_control_metrics,log_distance,1,non_anchor_p90_ae,12.12749001121521,0.0022466041745747
+S_control_metrics,log_distance,2,non_anchor_p90_ae,17.596643629074098,0.0126100630997172
+S_control_metrics,log_distance,3,non_anchor_p90_ae,18.595775163896807,0.0035434103980102
+S_control_metrics,direct_rf_all_features,1,non_anchor_p90_ae,4.797519893328349,0.0154162630499873
+S_control_metrics,direct_rf_all_features,2,non_anchor_p90_ae,8.302299029880102,0.0089114678883875
+S_control_metrics,direct_rf_all_features,3,non_anchor_p90_ae,9.830044816206168,0.0297525883980648
+S_control_metrics,direct_extra_all_features,1,non_anchor_p90_ae,4.801091925621033,0.0297643935764303
+S_control_metrics,direct_extra_all_features,2,non_anchor_p90_ae,9.276745431900023,0.0719156404350005
+S_control_metrics,direct_extra_all_features,3,non_anchor_p90_ae,12.584246220574364,0.1363987067566679
+S_control_metrics,wallpath_extra,1,non_anchor_p90_ae,4.83193396695455,0.0163246380259348
+S_control_metrics,wallpath_extra,2,non_anchor_p90_ae,8.01147881433699,0.0066546726975551
+S_control_metrics,wallpath_extra,3,non_anchor_p90_ae,8.836054908277037,0.0286200050120455
+S_control_metrics,logdistance_direct_extra,1,non_anchor_p90_ae,4.480485134442648,0.0127925545573147
+S_control_metrics,logdistance_direct_extra,2,non_anchor_p90_ae,9.748148562749227,0.2443048075187067
+S_control_metrics,logdistance_direct_extra,3,non_anchor_p90_ae,15.3748209753552,0.3669627226932088
+S_control_metrics,logdistance_residual_extra,1,non_anchor_p90_ae,4.526842773119609,0.0185480564688878
+S_control_metrics,logdistance_residual_extra,2,non_anchor_p90_ae,7.23617692014906,0.0070310053087869
+S_control_metrics,logdistance_residual_extra,3,non_anchor_p90_ae,7.546276131406561,0.0064956665538824
+S_control_metrics,logdistance_residual_extra_no_wall,1,non_anchor_p90_ae,4.759667838414511,0.020160618958899
+S_control_metrics,logdistance_residual_extra_no_wall,2,non_anchor_p90_ae,7.484411012967428,0.008349864265318
+S_control_metrics,logdistance_residual_extra_no_wall,3,non_anchor_p90_ae,7.673207157682012,0.0107057554047643
+S_control_metrics,log_distance,1,bias_db,-0.0328697454514913,0.0125768780911925
+S_control_metrics,log_distance,2,bias_db,-0.0243406105744846,0.0187199814963446
+S_control_metrics,log_distance,3,bias_db,-0.0220590325170741,0.0155969669826506
+S_control_metrics,direct_rf_all_features,1,bias_db,-0.1394808744716186,0.023723173763745
+S_control_metrics,direct_rf_all_features,2,bias_db,-0.8151422686866782,0.0307644235896712
+S_control_metrics,direct_rf_all_features,3,bias_db,-2.003682541987358,0.0356104381708191
+S_control_metrics,direct_extra_all_features,1,bias_db,-0.1834836671933493,0.0296489889249531
+S_control_metrics,direct_extra_all_features,2,bias_db,-2.0745883506101026,0.0956640664780876
+S_control_metrics,direct_extra_all_features,3,bias_db,-4.916036085548202,0.1528143113852423
+S_control_metrics,wallpath_extra,1,bias_db,0.0057758056545474,0.0211446770540423
+S_control_metrics,wallpath_extra,2,bias_db,-0.3809728563600996,0.0164946659156307
+S_control_metrics,wallpath_extra,3,bias_db,-0.9928605422280802,0.0174794436961535
+S_control_metrics,logdistance_direct_extra,1,bias_db,-0.1651808908983366,0.021272812429279
+S_control_metrics,logdistance_direct_extra,2,bias_db,-3.2394449736100697,0.2230228445181707
+S_control_metrics,logdistance_direct_extra,3,bias_db,-7.762403915467895,0.3857609657529955
+S_control_metrics,logdistance_residual_extra,1,bias_db,0.0142174061629533,0.0151421045464716
+S_control_metrics,logdistance_residual_extra,2,bias_db,-0.1058925535778851,0.0076156345190226
+S_control_metrics,logdistance_residual_extra,3,bias_db,-0.2960453047627158,0.0122369453286541
+S_control_metrics,logdistance_residual_extra_no_wall,1,bias_db,0.0065848737024546,0.0174527373751453
+S_control_metrics,logdistance_residual_extra_no_wall,2,bias_db,-0.0763640704049095,0.0081747513432275
+S_control_metrics,logdistance_residual_extra_no_wall,3,bias_db,-0.0793437661183936,0.0070163533468015
+S_control_contrasts,C1_residual_vs_direct_target,1,mae_diff,-0.0056759174664815,
+S_control_contrasts,C1_residual_vs_direct_target,1,p90_ae_diff,-0.0447159674962361,
+S_control_contrasts,C1_residual_vs_direct_target,2,mae_diff,1.7721617386606006,
+S_control_contrasts,C1_residual_vs_direct_target,2,p90_ae_diff,2.518310073746575,
+S_control_contrasts,C1_residual_vs_direct_target,3,mae_diff,5.461636114306636,
+S_control_contrasts,C1_residual_vs_direct_target,3,p90_ae_diff,7.843837911101791,
+S_control_contrasts,C2_logdistance_table_vs_full_table_direct,1,mae_diff,0.1652653626600901,
+S_control_contrasts,C2_logdistance_table_vs_full_table_direct,1,p90_ae_diff,0.3208693873087565,
+S_control_contrasts,C2_logdistance_table_vs_full_table_direct,2,mae_diff,-0.6008040442731646,
+S_control_contrasts,C2_logdistance_table_vs_full_table_direct,2,p90_ae_diff,-0.4712157267464532,
+S_control_contrasts,C2_logdistance_table_vs_full_table_direct,3,mae_diff,-2.299079924062924,
+S_control_contrasts,C2_logdistance_table_vs_full_table_direct,3,p90_ae_diff,-2.7931516839935258,
+S_control_contrasts,C3_with_vs_without_explicit_wall_inputs,1,mae_diff,0.0884147334893544,
+S_control_contrasts,C3_with_vs_without_explicit_wall_inputs,1,p90_ae_diff,0.2318964420954386,
+S_control_contrasts,C3_with_vs_without_explicit_wall_inputs,2,mae_diff,0.0831343110667334,
+S_control_contrasts,C3_with_vs_without_explicit_wall_inputs,2,p90_ae_diff,0.2473675380282932,
+S_control_contrasts,C3_with_vs_without_explicit_wall_inputs,3,mae_diff,0.030588330997003,
+S_control_contrasts,C3_with_vs_without_explicit_wall_inputs,3,p90_ae_diff,0.1262911577625675,
+S_control_contrasts,C4_no_wall_vs_wallpath_pi,1,mae_diff,0.0839393635590871,
+S_control_contrasts,C4_no_wall_vs_wallpath_pi,1,p90_ae_diff,0.072097068786621,
+S_control_contrasts,C4_no_wall_vs_wallpath_pi,2,mae_diff,0.3170556498368581,
+S_control_contrasts,C4_no_wall_vs_wallpath_pi,2,p90_ae_diff,0.5287604692247179,
+S_control_contrasts,C4_no_wall_vs_wallpath_pi,3,mae_diff,0.6703280450846698,
+S_control_contrasts,C4_no_wall_vs_wallpath_pi,3,p90_ae_diff,1.16682922800024,
+S_control_contrasts,C5_no_wall_vs_direct_extratrees,1,mae_diff,0.0711747117042541,
+S_control_contrasts,C5_no_wall_vs_direct_extratrees,1,p90_ae_diff,0.0442569777170816,
+S_control_contrasts,C5_no_wall_vs_direct_extratrees,2,mae_diff,1.0882233833207025,
+S_control_contrasts,C5_no_wall_vs_direct_extratrees,2,p90_ae_diff,1.7997268089718288,
+S_control_contrasts,C5_no_wall_vs_direct_extratrees,3,mae_diff,3.1319678592467093,
+S_control_contrasts,C5_no_wall_vs_direct_extratrees,3,p90_ae_diff,4.924395069345698,
+S_control_contrasts,C6_no_wall_vs_direct_rf,1,mae_diff,0.0604529745578765,
+S_control_contrasts,C6_no_wall_vs_direct_rf,1,p90_ae_diff,0.0395677331288655,
+S_control_contrasts,C6_no_wall_vs_direct_rf,2,mae_diff,0.490693962653478,
+S_control_contrasts,C6_no_wall_vs_direct_rf,2,p90_ae_diff,0.8227164372338189,
+S_control_contrasts,C6_no_wall_vs_direct_rf,3,mae_diff,1.2491858777305385,
+S_control_contrasts,C6_no_wall_vs_direct_rf,3,p90_ae_diff,2.1650554342098065,
+S_control_contrasts,all,0,max_abs_non_anchor_shift_mae_p90,0.015293067153152151,
+S_control_buildings,C1_residual_vs_direct_target,1,rmse_B21,-0.0892018517561315,
+S_control_buildings,C1_residual_vs_direct_target,1,rmse_B22,-0.0409327175680889,
+S_control_buildings,C1_residual_vs_direct_target,1,rmse_B23,-0.0394266882626965,
+S_control_buildings,C1_residual_vs_direct_target,1,rmse_B24,0.086701885739644,
+S_control_buildings,C1_residual_vs_direct_target,1,rmse_B25,-0.0290170214802292,
+S_control_buildings,C1_residual_vs_direct_target,2,rmse_B21,3.839740926032465,
+S_control_buildings,C1_residual_vs_direct_target,2,rmse_B22,0.7276346514383999,
+S_control_buildings,C1_residual_vs_direct_target,2,rmse_B23,1.817708550994608,
+S_control_buildings,C1_residual_vs_direct_target,2,rmse_B24,1.12697110198215,
+S_control_buildings,C1_residual_vs_direct_target,2,rmse_B25,1.105407999987733,
+S_control_buildings,C1_residual_vs_direct_target,3,rmse_B21,8.91659983360932,
+S_control_buildings,C1_residual_vs_direct_target,3,rmse_B22,4.074084488298436,
+S_control_buildings,C1_residual_vs_direct_target,3,rmse_B23,5.48495455132086,
+S_control_buildings,C1_residual_vs_direct_target,3,rmse_B24,4.649952144592796,
+S_control_buildings,C1_residual_vs_direct_target,3,rmse_B25,4.745282919470104,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,1,rmse_B21,0.3252915586281708,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,1,rmse_B22,0.1879551635835024,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,1,rmse_B23,0.050882963765358,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,1,rmse_B24,0.044588461502481,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,1,rmse_B25,0.5689576343302246,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,2,rmse_B21,-1.100172871865324,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,2,rmse_B22,-0.2314210556204761,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,2,rmse_B23,-0.806865059469172,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,2,rmse_B24,-0.5599712769274021,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,2,rmse_B25,0.2151939250747429,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,3,rmse_B21,-3.191071071567847,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,3,rmse_B22,-2.0046256091232086,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,3,rmse_B23,-2.51406073509934,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,3,rmse_B24,-2.3216978829841515,
+S_control_buildings,C2_logdistance_table_vs_full_table_direct,3,rmse_B25,-1.5123945336350355,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,1,rmse_B21,0.2224480616506961,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,1,rmse_B22,0.1384332442878446,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,1,rmse_B23,0.0982292372378797,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,1,rmse_B24,0.0730903901169047,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,1,rmse_B25,0.1093220359086078,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,2,rmse_B21,0.2072786850604176,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,2,rmse_B22,0.1727005433465234,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,2,rmse_B23,0.1030885615155767,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,2,rmse_B24,0.0730039989936732,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,2,rmse_B25,0.1038722541710238,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,3,rmse_B21,0.14679053959784,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,3,rmse_B22,0.0769791669144457,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,3,rmse_B23,0.0183374897909087,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,3,rmse_B24,0.0072286656552465,
+S_control_buildings,C3_with_vs_without_explicit_wall_inputs,3,rmse_B25,0.0606794699241652,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,1,rmse_B21,0.2593699605358504,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,1,rmse_B22,0.1741729671462851,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,1,rmse_B23,-0.0219548880858794,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,1,rmse_B24,0.1081910768539112,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,1,rmse_B25,0.3478993704741108,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,2,rmse_B21,0.62440210428679,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,2,rmse_B22,0.2257191306485237,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,2,rmse_B23,0.2803103123664981,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,2,rmse_B24,0.2095056954904233,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,2,rmse_B25,0.630625083822256,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,3,rmse_B21,1.105702309021826,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,3,rmse_B22,0.4212349815360111,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,3,rmse_B23,0.7744961052679107,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,3,rmse_B24,0.5009138107605173,
+S_control_buildings,C4_no_wall_vs_wallpath_pi,3,rmse_B25,0.977929792048169,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,1,rmse_B21,0.0136416452213431,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,1,rmse_B22,0.0085892017275688,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,1,rmse_B23,-0.0867729617352182,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,1,rmse_B24,0.0581999571252202,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,1,rmse_B25,0.4306185769413875,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,2,rmse_B21,2.532289369106724,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,2,rmse_B22,0.3235130524714003,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,2,rmse_B23,0.9077549300098592,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,2,rmse_B24,0.4939958260610745,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,2,rmse_B25,1.2167296708914526,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,3,rmse_B21,5.578738222443633,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,3,rmse_B22,1.992479712260782,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,3,rmse_B23,2.952556326430612,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,3,rmse_B24,2.3210255959533983,
+S_control_buildings,C5_no_wall_vs_direct_extratrees,3,rmse_B25,3.1722089159109026,
+S_control_buildings,C6_no_wall_vs_direct_rf,1,rmse_B21,0.025063564438374,
+S_control_buildings,C6_no_wall_vs_direct_rf,1,rmse_B22,0.0318885400092356,
+S_control_buildings,C6_no_wall_vs_direct_rf,1,rmse_B23,-0.0757682967197168,
+S_control_buildings,C6_no_wall_vs_direct_rf,1,rmse_B24,0.1093112834683336,
+S_control_buildings,C6_no_wall_vs_direct_rf,1,rmse_B25,0.3909580801158133,
+S_control_buildings,C6_no_wall_vs_direct_rf,2,rmse_B21,0.7921513624981261,
+S_control_buildings,C6_no_wall_vs_direct_rf,2,rmse_B22,0.1576383290674256,
+S_control_buildings,C6_no_wall_vs_direct_rf,2,rmse_B23,0.5980679866055152,
+S_control_buildings,C6_no_wall_vs_direct_rf,2,rmse_B24,0.2948838107753978,
+S_control_buildings,C6_no_wall_vs_direct_rf,2,rmse_B25,0.6698300632443216,
+S_control_buildings,C6_no_wall_vs_direct_rf,3,rmse_B21,1.7983858277855194,
+S_control_buildings,C6_no_wall_vs_direct_rf,3,rmse_B22,0.70177079270863,
+S_control_buildings,C6_no_wall_vs_direct_rf,3,rmse_B23,1.6974181835758853,
+S_control_buildings,C6_no_wall_vs_direct_rf,3,rmse_B24,1.0106858928390592,
+S_control_buildings,C6_no_wall_vs_direct_rf,3,rmse_B25,1.3312601014425496,

@@ -1,0 +1,57 @@
+\begin{table*}[tbp]
+\centering
+\caption{MAE, P90 absolute error, and mean signed error (dB) of the methods in the control analysis at 1\% anchors, as mean $\pm$ SD over the three anchor seeds. The mean error is prediction minus truth, so negative values mean underprediction. Table~3 of the main text gives the RMSE.}
+\label{tab:supp-control-metrics}
+\footnotesize
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Method & Task 1 & Task 2 & Task 3 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Full-grid MAE}} \\
+Log-distance prior & 6.009 $\pm$ 0.004 & 8.819 $\pm$ 0.004 & 9.367 $\pm$ 0.001 \\
+Direct RF & 1.898 $\pm$ 0.004 & 3.427 $\pm$ 0.006 & 4.314 $\pm$ 0.017 \\
+Direct ExtraTrees & 1.908 $\pm$ 0.010 & 4.025 $\pm$ 0.044 & 6.197 $\pm$ 0.111 \\
+WallPath-PI & 1.921 $\pm$ 0.006 & 3.254 $\pm$ 0.006 & 3.735 $\pm$ 0.019 \\
+Log-distance direct ExtraTrees & 1.743 $\pm$ 0.004 & 4.626 $\pm$ 0.159 & 8.496 $\pm$ 0.338 \\
+Log-distance residual ExtraTrees & 1.749 $\pm$ 0.005 & 2.854 $\pm$ 0.004 & 3.034 $\pm$ 0.005 \\
+Log-distance residual ExtraTrees, no wall inputs & 1.837 $\pm$ 0.006 & 2.937 $\pm$ 0.007 & 3.065 $\pm$ 0.008 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Non-anchor MAE}} \\
+Log-distance prior & 6.009 $\pm$ 0.004 & 8.820 $\pm$ 0.004 & 9.367 $\pm$ 0.001 \\
+Direct RF & 1.911 $\pm$ 0.004 & 3.448 $\pm$ 0.006 & 4.334 $\pm$ 0.018 \\
+Direct ExtraTrees & 1.921 $\pm$ 0.010 & 4.040 $\pm$ 0.044 & 6.208 $\pm$ 0.110 \\
+WallPath-PI & 1.937 $\pm$ 0.006 & 3.277 $\pm$ 0.006 & 3.759 $\pm$ 0.019 \\
+Log-distance direct ExtraTrees & 1.754 $\pm$ 0.004 & 4.638 $\pm$ 0.158 & 8.505 $\pm$ 0.338 \\
+Log-distance residual ExtraTrees & 1.763 $\pm$ 0.005 & 2.876 $\pm$ 0.004 & 3.058 $\pm$ 0.006 \\
+Log-distance residual ExtraTrees, no wall inputs & 1.853 $\pm$ 0.006 & 2.961 $\pm$ 0.007 & 3.091 $\pm$ 0.008 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Full-grid P90 absolute error}} \\
+Log-distance prior & 12.126 $\pm$ 0.003 & 17.596 $\pm$ 0.013 & 18.595 $\pm$ 0.003 \\
+Direct RF & 4.776 $\pm$ 0.016 & 8.272 $\pm$ 0.009 & 9.803 $\pm$ 0.030 \\
+Direct ExtraTrees & 4.781 $\pm$ 0.030 & 9.249 $\pm$ 0.072 & 12.562 $\pm$ 0.137 \\
+WallPath-PI & 4.808 $\pm$ 0.016 & 7.978 $\pm$ 0.007 & 8.805 $\pm$ 0.029 \\
+Log-distance direct ExtraTrees & 4.460 $\pm$ 0.013 & 9.720 $\pm$ 0.245 & 15.356 $\pm$ 0.367 \\
+Log-distance residual ExtraTrees & 4.504 $\pm$ 0.019 & 7.202 $\pm$ 0.007 & 7.512 $\pm$ 0.006 \\
+Log-distance residual ExtraTrees, no wall inputs & 4.736 $\pm$ 0.020 & 7.449 $\pm$ 0.008 & 7.638 $\pm$ 0.011 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Non-anchor P90 absolute error}} \\
+Log-distance prior & 12.127 $\pm$ 0.002 & 17.597 $\pm$ 0.013 & 18.596 $\pm$ 0.004 \\
+Direct RF & 4.798 $\pm$ 0.015 & 8.302 $\pm$ 0.009 & 9.830 $\pm$ 0.030 \\
+Direct ExtraTrees & 4.801 $\pm$ 0.030 & 9.277 $\pm$ 0.072 & 12.584 $\pm$ 0.136 \\
+WallPath-PI & 4.832 $\pm$ 0.016 & 8.011 $\pm$ 0.007 & 8.836 $\pm$ 0.029 \\
+Log-distance direct ExtraTrees & 4.480 $\pm$ 0.013 & 9.748 $\pm$ 0.244 & 15.375 $\pm$ 0.367 \\
+Log-distance residual ExtraTrees & 4.527 $\pm$ 0.019 & 7.236 $\pm$ 0.007 & 7.546 $\pm$ 0.006 \\
+Log-distance residual ExtraTrees, no wall inputs & 4.760 $\pm$ 0.020 & 7.484 $\pm$ 0.008 & 7.673 $\pm$ 0.011 \\
+\midrule
+\multicolumn{4}{@{}l}{\emph{Mean error}} \\
+Log-distance prior & $-$0.033 $\pm$ 0.013 & $-$0.024 $\pm$ 0.019 & $-$0.022 $\pm$ 0.016 \\
+Direct RF & $-$0.139 $\pm$ 0.024 & $-$0.815 $\pm$ 0.031 & $-$2.004 $\pm$ 0.036 \\
+Direct ExtraTrees & $-$0.183 $\pm$ 0.030 & $-$2.075 $\pm$ 0.096 & $-$4.916 $\pm$ 0.153 \\
+WallPath-PI & 0.006 $\pm$ 0.021 & $-$0.381 $\pm$ 0.016 & $-$0.993 $\pm$ 0.017 \\
+Log-distance direct ExtraTrees & $-$0.165 $\pm$ 0.021 & $-$3.239 $\pm$ 0.223 & $-$7.762 $\pm$ 0.386 \\
+Log-distance residual ExtraTrees & 0.014 $\pm$ 0.015 & $-$0.106 $\pm$ 0.008 & $-$0.296 $\pm$ 0.012 \\
+Log-distance residual ExtraTrees, no wall inputs & 0.007 $\pm$ 0.017 & $-$0.076 $\pm$ 0.008 & $-$0.079 $\pm$ 0.007 \\
+\bottomrule
+\end{tabular}
+\end{table*}

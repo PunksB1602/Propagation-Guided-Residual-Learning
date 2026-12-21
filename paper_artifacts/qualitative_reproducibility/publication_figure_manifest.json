@@ -1,0 +1,93 @@
+{
+  "purpose": "Publication-quality export derived from the verified archival-v4 qualitative implementation.",
+  "dpi": 500,
+  "pdf_fonttype": 42,
+  "ps_fonttype": 42,
+  "matplotlib_version": "3.10.8",
+  "archival_script": {
+    "path": "scripts\\plot_qualitative_final_v4_original.py",
+    "sha256": "D6A628880DE12D5B134380B82456EA9BF7728C0C4FAED188408075677D6BA70A"
+  },
+  "portable_wrapper": {
+    "path": "scripts\\generate_qualitative_figures.py",
+    "sha256": "0F8E7E1EABE0C4C7431DBE2BBCD4A560954C8AB8FFE65641070D77B683A10F2B"
+  },
+  "manuscript_mapping": {
+    "task3_b23_predictions_v4.pdf": "figure_task3_qualitative_predictions.pdf",
+    "task3_b23_errors_v4.pdf": "figure_task3_qualitative_errors.pdf",
+    "supp_source_like_predictions_v4.pdf": "figure_supp_task3_source_like_predictions.pdf",
+    "supp_source_like_errors_v4.pdf": "figure_supp_task3_source_like_errors.pdf",
+    "supp_frequency_shift_predictions_v4.pdf": "figure_supp_task3_frequency_shift_predictions.pdf",
+    "supp_frequency_shift_errors_v4.pdf": "figure_supp_task3_frequency_shift_errors.pdf"
+  },
+  "generated_files": {
+    "figure_manifest_v4.json": {
+      "bytes": 4114,
+      "sha256": "B5C919CBD96CCC98C9FAC920D9269B76F9FF34A3D704054C6FF7E7CE1E2E6AA1"
+    },
+    "supp_additional_antenna_errors_v4.pdf": {
+      "bytes": 481237,
+      "sha256": "12D9F3999867F12F5B747A7976E0825336C6274313D981E7F59E4BC0B65527D9"
+    },
+    "supp_additional_antenna_errors_v4.png": {
+      "bytes": 1105248,
+      "sha256": "9B1DD7531CC760639B00E5EDB9498F4EF783975A41964CC3F0E8A26970616113"
+    },
+    "supp_additional_antenna_predictions_v4.pdf": {
+      "bytes": 404720,
+      "sha256": "26F325DC0F6001DE9EEB3BD7CFBEAA844A4F7FCA3626255C1BC9DBA5F880DC2F"
+    },
+    "supp_additional_antenna_predictions_v4.png": {
+      "bytes": 821563,
+      "sha256": "D1468DF7AA5D44566DD40B0294BF6C0404E1EC9605FE85A969D08A118ECC555F"
+    },
+    "supp_frequency_shift_errors_v4.pdf": {
+      "bytes": 181691,
+      "sha256": "D507787F5A736DE68640A4A870DA87BCAC659F7EAE62C03369B8715377549049"
+    },
+    "supp_frequency_shift_errors_v4.png": {
+      "bytes": 411439,
+      "sha256": "F47F42D2AA13BF0BE318A0B7EBC39A5A792C18AA2480616194BA6DE642092E8F"
+    },
+    "supp_frequency_shift_predictions_v4.pdf": {
+      "bytes": 157578,
+      "sha256": "8376C656A731E3C2FA0051918741B0017CA375C89FC7D563AF399F0BF0394A41"
+    },
+    "supp_frequency_shift_predictions_v4.png": {
+      "bytes": 354716,
+      "sha256": "7540DB012BC1A42F4FF0B6125D5DB7588BBBE18825EDC8ED9755E2A3219FBCC9"
+    },
+    "supp_source_like_errors_v4.pdf": {
+      "bytes": 84289,
+      "sha256": "6998BFBC775B94CF552627C6919B22AFAC56F1AAA1D774275C98E1D2B4CA522D"
+    },
+    "supp_source_like_errors_v4.png": {
+      "bytes": 213370,
+      "sha256": "457DF320E3D03D396DE4545606442085834BCD2A9A57156BA75E2E83F32A0EE5"
+    },
+    "supp_source_like_predictions_v4.pdf": {
+      "bytes": 86589,
+      "sha256": "0F0B374E8810CD61C29B8B406FEA83DD49BEA7C6376C31C4A93504C4A9EEFF37"
+    },
+    "supp_source_like_predictions_v4.png": {
+      "bytes": 208920,
+      "sha256": "42F86246DCC70F6F0C8EF247A4716DDFD9CF388CCD592B344D2F7721D51D6C8F"
+    },
+    "task3_b23_errors_v4.pdf": {
+      "bytes": 481237,
+      "sha256": "4706E8B952E700179DDC3477EECDC00D7B8504DDAB0C6ACD066D5D9E1DEC8776"
+    },
+    "task3_b23_errors_v4.png": {
+      "bytes": 1105248,
+      "sha256": "9B1DD7531CC760639B00E5EDB9498F4EF783975A41964CC3F0E8A26970616113"
+    },
+    "task3_b23_predictions_v4.pdf": {
+      "bytes": 404720,
+      "sha256": "3CF05B88886FCC24358AC70775B388B7BDDBF9836A7CDE068C203DE2CECFB5A3"
+    },
+    "task3_b23_predictions_v4.png": {
+      "bytes": 821563,
+      "sha256": "D1468DF7AA5D44566DD40B0294BF6C0404E1EC9605FE85A969D08A118ECC555F"
+    }
+  }
+}

@@ -1,0 +1,207 @@
+{
+  "inputs": [
+    {
+      "path": "results/wallpath_pi_task1_final_seed11_r001/run_1/per_sample_metrics.csv",
+      "sha256": "cefb01922e7a1f4fc8348925362ec1cb6034067172f7fc1c41848f4c111493c4"
+    },
+    {
+      "path": "results/wallpath_pi_task1_final_seed22_r001/run_1/per_sample_metrics.csv",
+      "sha256": "f89452855fa931147d3e26f5f9049a1d1eb142767cd067f775dc2eba93537891"
+    },
+    {
+      "path": "results/wallpath_pi_task1_final_seed33_r001/run_1/per_sample_metrics.csv",
+      "sha256": "6db73d7205988667f42df637bd3c3a47e2565d9bf5d17195e54248b4b85bae84"
+    },
+    {
+      "path": "results/phycom_logdistance_residual_seed11_r001/run_1/per_sample_metrics.csv",
+      "sha256": "8d3ef937c825030fdf9c7ef44befa62526fa68d0d51aa176cd2a7bb3ae335a29"
+    },
+    {
+      "path": "results/phycom_logdistance_residual_seed22_r001/run_1/per_sample_metrics.csv",
+      "sha256": "e137f56fbe1f017a2833982344b782be5b11a9849c5314a3bfd0e05b9247a420"
+    },
+    {
+      "path": "results/phycom_logdistance_residual_seed33_r001/run_1/per_sample_metrics.csv",
+      "sha256": "3a04d90ed1c492d75a0ccd379087265be51cab39ecebd6e2ae65ddd93136fff7"
+    },
+    {
+      "path": "results/phycom_logdistance_direct_seed11_r001/run_1/per_sample_metrics.csv",
+      "sha256": "18653f6266e16bc015c50ed6bd5567d9ba0561551975022e3a76fd6a97cae511"
+    },
+    {
+      "path": "results/phycom_logdistance_direct_seed22_r001/run_1/per_sample_metrics.csv",
+      "sha256": "f391b9fdf0f454010ac3016e052ddfb44c859de7a6faae2286c097733f496963"
+    },
+    {
+      "path": "results/phycom_logdistance_direct_seed33_r001/run_1/per_sample_metrics.csv",
+      "sha256": "a3cee794271e8fb39578b6c1eb03f5979419f9f1b097c5ec3a6a706060556862"
+    },
+    {
+      "path": "results/phycom_logdistance_no_wall_seed11_r001/run_1/per_sample_metrics.csv",
+      "sha256": "0fc326a8f3405ba3326005bf5e440abb4ad86f93678915e7dd4038002658efb2"
+    },
+    {
+      "path": "results/phycom_logdistance_no_wall_seed22_r001/run_1/per_sample_metrics.csv",
+      "sha256": "7fc2d449481a9cc7858607de990fd5e65fbb1717f9d31aae6ecc0ffa656448d8"
+    },
+    {
+      "path": "results/phycom_logdistance_no_wall_seed33_r001/run_1/per_sample_metrics.csv",
+      "sha256": "7d1e51d7312bf799fa49f6086b5fb1b3dd561272d1505c99e98cdbdf51daab61"
+    },
+    {
+      "path": "results/transfer_task1_to_task2_final_seed11_r001/per_sample_metrics.csv",
+      "sha256": "67cea0ececfdd82c1f2a29836e5098a86fd17e634364902f97f47f8ae27ea06a"
+    },
+    {
+      "path": "results/transfer_task1_to_task2_final_seed22_r001/per_sample_metrics.csv",
+      "sha256": "beba73c0969d5cea775f0bc1f0865a74dd865be7e3057fd37a0f60e3df0106a0"
+    },
+    {
+      "path": "results/transfer_task1_to_task2_final_seed33_r001/per_sample_metrics.csv",
+      "sha256": "8daf1858709ba97cd8044ab54ef0d945148b5ab2d1ab2accb4f0568a0e9a6be7"
+    },
+    {
+      "path": "results/phycom_logdistance_transfer_task2_seed11_r001/per_sample_metrics.csv",
+      "sha256": "7263d07cff79db277a24b02bc2612d5a8969119659551ea933c62bfd1fb4dbb5"
+    },
+    {
+      "path": "results/phycom_logdistance_transfer_task2_seed22_r001/per_sample_metrics.csv",
+      "sha256": "629ef6d85c9a702e3b0bb300c768356ef085eb23d66b00374190ea9d1da38db7"
+    },
+    {
+      "path": "results/phycom_logdistance_transfer_task2_seed33_r001/per_sample_metrics.csv",
+      "sha256": "6a0c450911d4a72ddbd4dbad4f3c385eefea3615a6b147c35034ea426fa929ab"
+    },
+    {
+      "path": "results/phycom_logdistance_direct_transfer_task2_seed11_r001/per_sample_metrics.csv",
+      "sha256": "5fe233a2591326920564c15708e0e19ed89d962429f74188afeb9fbb594c78a2"
+    },
+    {
+      "path": "results/phycom_logdistance_direct_transfer_task2_seed22_r001/per_sample_metrics.csv",
+      "sha256": "d4a60e2f0ac7e50631b65aa1acb3a0fea73f425d2deef6b383aa7d5b3f644e49"
+    },
+    {
+      "path": "results/phycom_logdistance_direct_transfer_task2_seed33_r001/per_sample_metrics.csv",
+      "sha256": "486c89aeb0379fe38d6ab2a96b8034928ff7009827f150d0672a0b2f7d0630ca"
+    },
+    {
+      "path": "results/phycom_logdistance_no_wall_transfer_task2_seed11_r001/per_sample_metrics.csv",
+      "sha256": "0233561a1b16792567ad1f864430daa2723d1f0fff8c0178a798f32460b49fcc"
+    },
+    {
+      "path": "results/phycom_logdistance_no_wall_transfer_task2_seed22_r001/per_sample_metrics.csv",
+      "sha256": "d65080b9d5ccfbf0bba8b03369dd2abafa0243b2928fa05cc17f0d089a3e1a74"
+    },
+    {
+      "path": "results/phycom_logdistance_no_wall_transfer_task2_seed33_r001/per_sample_metrics.csv",
+      "sha256": "23b9cfa0fae8bd8b4145f0b4cf692ca0e73197a6bef1dcc4d32055a007555d61"
+    },
+    {
+      "path": "results/transfer_task1_to_task3_final_seed11_r001/per_sample_metrics.csv",
+      "sha256": "c7f2376ef3b18f1fca3ea7a78b58279621cc766fad19a4f7901a71ca1deef7c1"
+    },
+    {
+      "path": "results/transfer_task1_to_task3_final_seed22_r001/per_sample_metrics.csv",
+      "sha256": "5851b77eab945e341d2d3427b3205cbcb459c937bfb6edb843466e28ac907ca5"
+    },
+    {
+      "path": "results/transfer_task1_to_task3_final_seed33_r001/per_sample_metrics.csv",
+      "sha256": "b3ecc5abc0995c9b3c14a78871ecddd57cc4bf39bf7f7111daf08fc9d24d4d49"
+    },
+    {
+      "path": "results/phycom_logdistance_transfer_task3_seed11_r001/per_sample_metrics.csv",
+      "sha256": "6e5c1bb32a307421442e9f147b1e23c601a6375046fe462cd15b841772a0b7f5"
+    },
+    {
+      "path": "results/phycom_logdistance_transfer_task3_seed22_r001/per_sample_metrics.csv",
+      "sha256": "81706aa1388c46aa963ce17997ad48b2270616821e762e9e79740401c20db41b"
+    },
+    {
+      "path": "results/phycom_logdistance_transfer_task3_seed33_r001/per_sample_metrics.csv",
+      "sha256": "11a405f69fa91fc406c828d4175afb74c913fa0dc9b96c36a27d9f90396ffb5a"
+    },
+    {
+      "path": "results/phycom_logdistance_direct_transfer_task3_seed11_r001/per_sample_metrics.csv",
+      "sha256": "e11ede0640f844591faf6445999e67ea46788b394946fb20475497d26b4f747b"
+    },
+    {
+      "path": "results/phycom_logdistance_direct_transfer_task3_seed22_r001/per_sample_metrics.csv",
+      "sha256": "f15fa9db0749a843dc30745b773fbc87e47489954b7fc9a3be75c09fbbc913ef"
+    },
+    {
+      "path": "results/phycom_logdistance_direct_transfer_task3_seed33_r001/per_sample_metrics.csv",
+      "sha256": "e8b9bb9c679f3acab7411c83846183c152c96981c7592ed799523248926f3f3e"
+    },
+    {
+      "path": "results/phycom_logdistance_no_wall_transfer_task3_seed11_r001/per_sample_metrics.csv",
+      "sha256": "8b3b054d6b30ed6d2eba460bbc19c94f3bf60e1c95306ffef14f907bddcd822b"
+    },
+    {
+      "path": "results/phycom_logdistance_no_wall_transfer_task3_seed22_r001/per_sample_metrics.csv",
+      "sha256": "62a7f4fa545aca212848d16210bbdb0225a8843c47909a5a0d11189ea5a0c9d8"
+    },
+    {
+      "path": "results/phycom_logdistance_no_wall_transfer_task3_seed33_r001/per_sample_metrics.csv",
+      "sha256": "6f0d4382f7cb7d525cb0af5d835fce790f660566aeebafac76f70a2d91d92eab"
+    }
+  ],
+  "anchor_rate": 0.01,
+  "seeds": [
+    11,
+    22,
+    33
+  ],
+  "bootstrap_replicates": 20000,
+  "bootstrap_seed": 20261021,
+  "difference_definition": "comparator minus candidate; positive favours the candidate",
+  "contrasts": [
+    {
+      "id": "C1_residual_vs_direct_target",
+      "candidate": "logdistance_residual_extra",
+      "comparator": "logdistance_direct_extra",
+      "role": "primary"
+    },
+    {
+      "id": "C2_logdistance_table_vs_full_table_direct",
+      "candidate": "logdistance_direct_extra",
+      "comparator": "direct_extra_all_features",
+      "role": "secondary"
+    },
+    {
+      "id": "C3_with_vs_without_explicit_wall_inputs",
+      "candidate": "logdistance_residual_extra",
+      "comparator": "logdistance_residual_extra_no_wall",
+      "role": "secondary"
+    },
+    {
+      "id": "C4_no_wall_vs_wallpath_pi",
+      "candidate": "logdistance_residual_extra_no_wall",
+      "comparator": "wallpath_extra",
+      "role": "secondary"
+    },
+    {
+      "id": "C5_no_wall_vs_direct_extratrees",
+      "candidate": "logdistance_residual_extra_no_wall",
+      "comparator": "direct_extra_all_features",
+      "role": "secondary"
+    },
+    {
+      "id": "C6_no_wall_vs_direct_rf",
+      "candidate": "logdistance_residual_extra_no_wall",
+      "comparator": "direct_rf_all_features",
+      "role": "secondary"
+    }
+  ],
+  "self_check_max_differences": {
+    "table3_means_and_sds": 4.440892098500626e-15,
+    "table4_omit_one": 1.3877787807814457e-16,
+    "factorial_contrast_bootstrap": 8.881784197001252e-16
+  },
+  "environment": {
+    "python": "3.11.14",
+    "numpy": "2.4.2",
+    "pandas": "2.3.3",
+    "scikit_learn": "1.7.1",
+    "joblib": "1.5.3"
+  }
+}

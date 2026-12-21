@@ -1,0 +1,55 @@
+task,sparse_seed,method_id,method,source_kind,rmse,non_anchor_rmse,source_csv
+2,11,wallpath_extra,WallPath-PI,original,4.81799763333802,4.83879932616489,results/task1_to_task2_final_3seed_all_results.csv
+2,22,wallpath_extra,WallPath-PI,original,4.81300750244784,4.83366818245891,results/task1_to_task2_final_3seed_all_results.csv
+2,33,wallpath_extra,WallPath-PI,original,4.82462574483632,4.84564388089844,results/task1_to_task2_final_3seed_all_results.csv
+2,11,wallpath_rf,WallPath-RF,original,5.2180606935023,5.23713627777205,results/task1_to_task2_final_3seed_all_results.csv
+2,22,wallpath_rf,WallPath-RF,original,5.22134009091783,5.24065717871538,results/task1_to_task2_final_3seed_all_results.csv
+2,33,wallpath_rf,WallPath-RF,original,5.28142236187234,5.30062009825213,results/task1_to_task2_final_3seed_all_results.csv
+2,11,wallpath_calibrated,WallPath-Calibrated,original,5.13705440553717,5.15829891012391,results/task1_to_task2_final_3seed_all_results.csv
+2,22,wallpath_calibrated,WallPath-Calibrated,original,5.1724952350926,5.19359153436059,results/task1_to_task2_final_3seed_all_results.csv
+2,33,wallpath_calibrated,WallPath-Calibrated,original,5.0923809550174,5.11331795275967,results/task1_to_task2_final_3seed_all_results.csv
+2,11,direct_rf_all_features,Direct RF,original,4.92608512401535,4.94517352937508,results/task1_to_task2_final_3seed_all_results.csv
+2,22,direct_rf_all_features,Direct RF,original,4.93047610613393,4.94974405081764,results/task1_to_task2_final_3seed_all_results.csv
+2,33,direct_rf_all_features,Direct RF,original,4.92427518581868,4.94313411239287,results/task1_to_task2_final_3seed_all_results.csv
+2,11,direct_extra_all_features,Direct ExtraTrees,original,5.47023010154917,5.487023638824,results/task1_to_task2_final_3seed_all_results.csv
+2,22,direct_extra_all_features,Direct ExtraTrees,original,5.54663093398556,5.56296802139153,results/task1_to_task2_final_3seed_all_results.csv
+2,33,direct_extra_all_features,Direct ExtraTrees,original,5.54100215824305,5.55701068861244,results/task1_to_task2_final_3seed_all_results.csv
+2,11,multi_wall_residual_idw,Multi-wall residual IDW,original,5.63219861277423,5.66060665980855,results/task1_to_task2_final_3seed_all_results.csv
+2,22,multi_wall_residual_idw,Multi-wall residual IDW,original,5.61384491437445,5.64216035682826,results/task1_to_task2_final_3seed_all_results.csv
+2,33,multi_wall_residual_idw,Multi-wall residual IDW,original,5.63577373427314,5.66419967089386,results/task1_to_task2_final_3seed_all_results.csv
+2,11,direct_rf_all_features_bias_crossfit,Direct RF + cross-fitted bias,control,4.79916391134926,4.81859308688076,results/phycom_direct_rf_bias_task2_seed11_r001/final_evaluation_results.csv
+2,22,direct_rf_all_features_bias_crossfit,Direct RF + cross-fitted bias,control,4.79310327158583,4.81266425624297,results/phycom_direct_bias_task2_seed22_r001/final_evaluation_results.csv
+2,33,direct_rf_all_features_bias_crossfit,Direct RF + cross-fitted bias,control,4.79752137711628,4.81676481233256,results/phycom_direct_bias_task2_seed33_r001/final_evaluation_results.csv
+2,11,direct_extra_all_features_bias_crossfit,Direct ExtraTrees + cross-fitted bias,control,4.90266735852685,4.92074734109891,results/phycom_direct_extra_bias_task2_seed11_r001/final_evaluation_results.csv
+2,22,direct_extra_all_features_bias_crossfit,Direct ExtraTrees + cross-fitted bias,control,4.90194333753721,4.91970366723416,results/phycom_direct_bias_task2_seed22_r001/final_evaluation_results.csv
+2,33,direct_extra_all_features_bias_crossfit,Direct ExtraTrees + cross-fitted bias,control,4.89675056625981,4.91435581674236,results/phycom_direct_bias_task2_seed33_r001/final_evaluation_results.csv
+2,11,logdistance_residual_extra,Log-distance residual ExtraTrees,control,4.29333183698837,4.31379420290814,results/phycom_logdistance_transfer_task2_seed11_r001/final_evaluation_results.csv
+2,22,logdistance_residual_extra,Log-distance residual ExtraTrees,control,4.29046972073172,4.31093195600079,results/phycom_logdistance_transfer_task2_seed22_r001/final_evaluation_results.csv
+2,33,logdistance_residual_extra,Log-distance residual ExtraTrees,control,4.29352550108106,4.31392262260788,results/phycom_logdistance_transfer_task2_seed33_r001/final_evaluation_results.csv
+3,11,wallpath_extra,WallPath-PI,original,5.29924286707537,5.31982962821099,results/task1_to_task3_final_3seed_all_results.csv
+3,22,wallpath_extra,WallPath-PI,original,5.33545521579936,5.35594749728468,results/task1_to_task3_final_3seed_all_results.csv
+3,33,wallpath_extra,WallPath-PI,original,5.32388381842928,5.34492997020045,results/task1_to_task3_final_3seed_all_results.csv
+3,11,wallpath_rf,WallPath-RF,original,6.22830398716367,6.246168532197,results/task1_to_task3_final_3seed_all_results.csv
+3,22,wallpath_rf,WallPath-RF,original,6.28052416032057,6.29863075452753,results/task1_to_task3_final_3seed_all_results.csv
+3,33,wallpath_rf,WallPath-RF,original,6.39197306318767,6.40919063388872,results/task1_to_task3_final_3seed_all_results.csv
+3,11,wallpath_calibrated,WallPath-Calibrated,original,6.29973552909764,6.32183642291214,results/task1_to_task3_final_3seed_all_results.csv
+3,22,wallpath_calibrated,WallPath-Calibrated,original,6.34166622102775,6.36325550752659,results/task1_to_task3_final_3seed_all_results.csv
+3,33,wallpath_calibrated,WallPath-Calibrated,original,6.18800959996978,6.20963175205313,results/task1_to_task3_final_3seed_all_results.csv
+3,11,direct_rf_all_features,Direct RF,original,5.85893135387926,5.87720888319836,results/task1_to_task3_final_3seed_all_results.csv
+3,22,direct_rf_all_features,Direct RF,original,5.89273690363386,5.91161156288535,results/task1_to_task3_final_3seed_all_results.csv
+3,33,direct_rf_all_features,Direct RF,original,5.86245992362122,5.88047950761553,results/task1_to_task3_final_3seed_all_results.csv
+3,11,direct_extra_all_features,Direct ExtraTrees,original,7.65541867895069,7.66914566217196,results/task1_to_task3_final_3seed_all_results.csv
+3,22,direct_extra_all_features,Direct ExtraTrees,original,7.8095539893877,7.82285259189662,results/task1_to_task3_final_3seed_all_results.csv
+3,33,direct_extra_all_features,Direct ExtraTrees,original,7.83564829758455,7.8485615950333,results/task1_to_task3_final_3seed_all_results.csv
+3,11,multi_wall_residual_idw,Multi-wall residual IDW,original,5.8582122525042,5.88775975668696,results/task1_to_task3_final_3seed_all_results.csv
+3,22,multi_wall_residual_idw,Multi-wall residual IDW,original,5.85263419328071,5.88215357219233,results/task1_to_task3_final_3seed_all_results.csv
+3,33,multi_wall_residual_idw,Multi-wall residual IDW,original,5.85740716306489,5.8869506237687,results/task1_to_task3_final_3seed_all_results.csv
+3,11,direct_rf_all_features_bias_crossfit,Direct RF + cross-fitted bias,control,5.38776158787578,5.40707000347524,results/phycom_direct_rf_bias_task3_seed11_r001/final_evaluation_results.csv
+3,22,direct_rf_all_features_bias_crossfit,Direct RF + cross-fitted bias,control,5.41300535636432,5.43271546373415,results/phycom_direct_bias_task3_seed22_r001/final_evaluation_results.csv
+3,33,direct_rf_all_features_bias_crossfit,Direct RF + cross-fitted bias,control,5.40540137304181,5.42430845698696,results/phycom_direct_bias_task3_seed33_r001/final_evaluation_results.csv
+3,11,direct_extra_all_features_bias_crossfit,Direct ExtraTrees + cross-fitted bias,control,5.67150914003298,5.68848204870417,results/phycom_direct_extra_bias_task3_seed11_r001/final_evaluation_results.csv
+3,22,direct_extra_all_features_bias_crossfit,Direct ExtraTrees + cross-fitted bias,control,5.63418539534886,5.65098216768609,results/phycom_direct_bias_task3_seed22_r001/final_evaluation_results.csv
+3,33,direct_extra_all_features_bias_crossfit,Direct ExtraTrees + cross-fitted bias,control,5.66600574559394,5.68230500980099,results/phycom_direct_bias_task3_seed33_r001/final_evaluation_results.csv
+3,11,logdistance_residual_extra,Log-distance residual ExtraTrees,control,4.49881336348934,4.52003478056405,results/phycom_logdistance_transfer_task3_seed11_r001/final_evaluation_results.csv
+3,22,logdistance_residual_extra,Log-distance residual ExtraTrees,control,4.49878338915659,4.52003474176765,results/phycom_logdistance_transfer_task3_seed22_r001/final_evaluation_results.csv
+3,33,logdistance_residual_extra,Log-distance residual ExtraTrees,control,4.50680975034785,4.52800600046952,results/phycom_logdistance_transfer_task3_seed33_r001/final_evaluation_results.csv

@@ -1,0 +1,242 @@
+{
+  "settings": {
+    "pilot_directory": "results/neural_pilot_seed11_cpu12",
+    "source_config": "configs/config_icassp2025_task1_final_seed11_r001.yaml",
+    "seeds": [
+      11,
+      22,
+      33
+    ],
+    "anchor_rate": 0.01,
+    "prepare_workers": 12,
+    "width": 32,
+    "crop_size": 256,
+    "target_scale_db": 40.0,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0001,
+    "selected_epochs": {
+      "unet_direct": 36,
+      "unet_residual": 45
+    },
+    "target_rates": [
+      0.01,
+      0.005,
+      0.05,
+      0.1
+    ]
+  },
+  "source_hashes": {
+    "scripts/analysis/run_neural_final.py": "2d0bf77121a23f1f8ed248348955eeb5e76b033de5176cf80ac50879648fb3da",
+    "scripts/analysis/run_neural_pilot.py": "0ec5ee5c88ed49c049f6f181e3efd1cbd548dca0ba2b26856468c506fb1d79df",
+    "src/wallpath_pi/__init__.py": "1e10fd2259afb35d520426b280e3823b0095188d99fec8cda9e833e494c716cb",
+    "src/wallpath_pi/baselines/__init__.py": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+    "src/wallpath_pi/baselines/idw.py": "658107c6a490fadb7819ba2f86e8d86a339fec4dde8a2ea328c16949694c7e7c",
+    "src/wallpath_pi/baselines/propagation.py": "be7291a1baa500170e37fc53ed0c810eca70626e7c8424514aacf4e71ff43a01",
+    "src/wallpath_pi/data/__init__.py": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+    "src/wallpath_pi/data/dataset.py": "5562ae8838cb11ef7d0bf09c050d48b66ef20d5c93f02572091e00603ab32e79",
+    "src/wallpath_pi/data/sparse.py": "3c7c692d5bc94ba1f1a638b4f127e2c85033cb6e43ce0078b49d267bee9d9289",
+    "src/wallpath_pi/data/splits.py": "ccc242189f20b8248ad2639745fcbf966bd227b1c006ea16660277d9e341d722",
+    "src/wallpath_pi/data/synthetic.py": "b1922c1d41b3129da56377552b1bd113af22ce1f863c78384f98dc2b81c798f3",
+    "src/wallpath_pi/evaluation/__init__.py": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+    "src/wallpath_pi/evaluation/metrics.py": "c24a200275017d7a3fccc97aa3acbad6332e2a233c935ea87915abdc7048b086",
+    "src/wallpath_pi/experiments/pipeline.py": "9de1bd3da78103d16f92994aa39182fea39cdc6ec6d834578fc94c4a3ee22a4a",
+    "src/wallpath_pi/features/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/wallpath_pi/features/raster.py": "71e241331b45a7710cf01e4c15b825b86b74bd5561e5ec0cc24c543fea48f4a4",
+    "src/wallpath_pi/features/sparse.py": "8c1ab8ac901bd35222ef9d80129a6ec4ee5370b071752bc6e3e94e27d33ab2c2",
+    "src/wallpath_pi/geometry/__init__.py": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+    "src/wallpath_pi/geometry/cache.py": "b0097c5bb89d5a3ec2665cf4c4114f27f4d2a92af637ae8d39dace37704c3aa7",
+    "src/wallpath_pi/geometry/features.py": "8c58561a2833bcf1ef48f37e3d6bc79182527b2cd4fb257d03e4332d905efe63",
+    "src/wallpath_pi/geometry/raster.py": "ffb4f3f6087cca40fa62e0f6685ccc0816314191102fe2a9054dc348dadd8bcd",
+    "src/wallpath_pi/models/__init__.py": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+    "src/wallpath_pi/models/registry.py": "7b0826c4556b88d18db4b901b92151e1e18a318cc4997a1b85029ebc4382f0e3",
+    "src/wallpath_pi/models/unet.py": "49514065fd4a8ee3ee90ad1311a758350ac81c0a0f1c1413ed4b81f2c4939243",
+    "src/wallpath_pi/physics/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "src/wallpath_pi/physics/pathloss.py": "f40f3dca5cfe1444fe7c8b04134064e6ed8f74d81ad741a18ac22312829d354c",
+    "src/wallpath_pi/training/__init__.py": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+    "src/wallpath_pi/training/pipeline.py": "76df6aa330c60391410932d5078c9a9ed8363d920ce6a341df411b511b6598d6",
+    "src/wallpath_pi/utils/__init__.py": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+    "src/wallpath_pi/utils/config.py": "dcd8ba66fef91ae7545428ce17269025f4962e36ef39f9511df59d60e6000437",
+    "src/wallpath_pi/utils/hashing.py": "b8c8d791cccbeaf35f1177b881c14d08561c9f64febe393ca1fc339635cae9de",
+    "src/wallpath_pi/utils/paths.py": "b0deefcc0783c2edbaf68de675cfbe8f8a0479dce7f0cf1dc561167e5c8e4cae",
+    "src/wallpath_pi/utils/plotter.py": "dc35385cbf335f0da6c0ebe14937874fca758ca8517edd6ce938eb85688c109f",
+    "src/wallpath_pi/utils/run_summary.py": "3be09256464d7ebb47c16a393b7401b6245f52beb6d7141f6c456b3ff5e99e84",
+    "src/wallpath_pi/utils/seed.py": "a85369a13190a5317a53095967bdb108efa83df18f458435adfa8c2cd334fe7c"
+  },
+  "source_config": {
+    "paths": {
+      "data_root": "./data/icassp2025_indoor_converted_task1_full",
+      "results_root": "./results",
+      "cache_root": "./data/processed/cache/base_maps",
+      "train_csv": "train_split.csv",
+      "val_csv": "val_split.csv",
+      "eval_csv": "val_split.csv"
+    },
+    "dataset": {
+      "material_ids": [
+        1,
+        2,
+        3
+      ],
+      "min_distance_m": 0.25,
+      "clip_min_db": 13.0,
+      "clip_max_db": 160.0,
+      "treat_clip_max_as_clipped": true,
+      "cache_features": true,
+      "feature_set": {
+        "coordinate_features": true,
+        "raster_wall_features": true,
+        "material_features": true,
+        "sparse_anchor_features": true,
+        "baseline_prediction_features": true,
+        "k_nearest_anchors": 4,
+        "idw_power": 2.0,
+        "idw_eps": 1e-06
+      }
+    },
+    "split": {
+      "group_column": "scene_id",
+      "train_scenes": [
+        "B1",
+        "B2",
+        "B3",
+        "B4",
+        "B5",
+        "B6",
+        "B7",
+        "B8",
+        "B9",
+        "B10",
+        "B11",
+        "B12",
+        "B13",
+        "B14",
+        "B15",
+        "B16",
+        "B17",
+        "B18",
+        "B19",
+        "B20"
+      ],
+      "val_scenes": [
+        "B21",
+        "B22",
+        "B23",
+        "B24",
+        "B25"
+      ]
+    },
+    "experiment": {
+      "experiment_name": "wallpath_pi_task1_final_seed11_r001",
+      "seed": 42
+    },
+    "train": {
+      "methods": [
+        "log_distance",
+        "multi_wall",
+        "idw",
+        "multi_wall_residual_idw",
+        "direct_rf_geometry",
+        "direct_rf_sparse_anchor",
+        "direct_rf_all_features",
+        "direct_extra_all_features",
+        "wallpath_rf",
+        "wallpath_extra",
+        "wallpath_calibrated"
+      ],
+      "primary_method": "wallpath_extra",
+      "sparse_rates": [
+        0.01
+      ],
+      "sparse_seeds": [
+        11
+      ],
+      "min_anchors": 16,
+      "max_train_points_per_sample": 1000,
+      "prepare_n_jobs": 4,
+      "baseline_ridge_alpha": 1e-06,
+      "model_params": {
+        "random_forest": {
+          "n_estimators": 100,
+          "max_depth": 18,
+          "min_samples_leaf": 1,
+          "n_jobs": 4
+        },
+        "extra_trees": {
+          "n_estimators": 150,
+          "max_depth": 20,
+          "min_samples_leaf": 1,
+          "n_jobs": 4
+        }
+      }
+    },
+    "baseline": {
+      "d0_m": 1.0,
+      "idw_power": 2.0,
+      "idw_eps": 1e-06,
+      "idw_query_chunk_size": "auto"
+    },
+    "evaluation": {
+      "metrics": [
+        "rmse",
+        "mae",
+        "median_ae",
+        "p90_ae",
+        "los_rmse",
+        "nlos_rmse",
+        "high_wall_rmse",
+        "unclipped_rmse",
+        "non_anchor_rmse",
+        "non_anchor_mae",
+        "non_anchor_p90_ae",
+        "non_anchor_los_rmse",
+        "non_anchor_nlos_rmse",
+        "free_space_rmse",
+        "wall_region_rmse"
+      ],
+      "high_wall_count_threshold": 2,
+      "export_npz": false,
+      "primary_sparse_rate": 0.01,
+      "primary_sparse_seed": 11,
+      "bootstrap_iterations": 100,
+      "bootstrap_confidence": 0.95
+    },
+    "system": {
+      "deterministic": true,
+      "num_threads": 1
+    }
+  },
+  "pilot_protocol_sha256": "d6e61464915d1ac4c4f696b5755ea5152d1154825af85168fa51fb1c6974864c",
+  "torch": "2.14.0+cu130",
+  "fingerprint": "d9c9f418b9ba1c75e1e66b263694ab1a3dab8b986e6be53f4f43d2b27c33066c",
+  "selection": "B17-B20 source-only seed11",
+  "final_source_buildings": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+  ],
+  "heldout_buildings": [
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "lr_schedule": "Replay source-validation learning rates, identical recipe across final seeds"
+}

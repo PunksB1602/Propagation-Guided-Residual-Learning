@@ -1,0 +1,453 @@
+{
+  "status": "completed",
+  "experiment_name": "transfer_wallpath_pi_task1_final_seed22_r001_to_wallpath_pi_task1_to_task2_unseen_buildings_transfer",
+  "env": {
+    "timestamp_local": "2026-10-15 21:47:01",
+    "python": "3.11.14 | packaged by Anaconda, Inc. | (main, Oct 21 2025, 18:30:03) [MSC v.1929 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.26300-SP0"
+  },
+  "config": {
+    "data_root": "./data/icassp2025_indoor_converted_task2_full",
+    "results_root": "./results",
+    "train_csv": "train_split.csv",
+    "val_csv": "val_split.csv",
+    "eval_csv": "val_split.csv",
+    "cache_root": "./data/processed/cache/base_maps",
+    "synthetic": {},
+    "dataset": {
+      "material_ids": [
+        1,
+        2,
+        3
+      ],
+      "min_distance_m": 0.25,
+      "clip_min_db": 13.0,
+      "clip_max_db": 160.0,
+      "treat_clip_max_as_clipped": true,
+      "cache_features": true,
+      "feature_set": {
+        "coordinate_features": true,
+        "raster_wall_features": true,
+        "material_features": true,
+        "sparse_anchor_features": true,
+        "baseline_prediction_features": true,
+        "k_nearest_anchors": 4,
+        "idw_power": 2.0,
+        "idw_eps": 1e-06
+      }
+    },
+    "material_ids": [
+      1,
+      2,
+      3
+    ],
+    "min_distance_m": 0.25,
+    "clip_min_db": 13.0,
+    "clip_max_db": 160.0,
+    "treat_clip_max_as_clipped": true,
+    "feature_set": {
+      "coordinate_features": true,
+      "raster_wall_features": true,
+      "material_features": true,
+      "sparse_anchor_features": true,
+      "baseline_prediction_features": true,
+      "k_nearest_anchors": 4,
+      "idw_power": 2.0,
+      "idw_eps": 1e-06
+    },
+    "cache_features": true,
+    "group_column": "scene_id",
+    "experiment_name": "wallpath_pi_task1_to_task2_unseen_buildings_transfer",
+    "seed": 42,
+    "methods": [
+      "direct_rf_all_features",
+      "direct_rf_all_features_bias_calibrated",
+      "direct_rf_all_features_bias_crossfit",
+      "direct_extra_all_features",
+      "direct_extra_all_features_bias_calibrated",
+      "direct_extra_all_features_bias_crossfit"
+    ],
+    "primary_method": "wallpath_extra",
+    "sparse_rates": [
+      0.01
+    ],
+    "sparse_seeds": [
+      22
+    ],
+    "min_anchors": 16,
+    "max_train_points_per_sample": 300,
+    "baseline_ridge_alpha": 1e-06,
+    "model_params": {
+      "random_forest": {
+        "n_estimators": 40,
+        "max_depth": 18,
+        "min_samples_leaf": 1,
+        "n_jobs": 4
+      },
+      "extra_trees": {
+        "n_estimators": 60,
+        "max_depth": 20,
+        "min_samples_leaf": 1,
+        "n_jobs": 4
+      }
+    },
+    "prepare_n_jobs": 4,
+    "baseline": {
+      "d0_m": 1.0,
+      "idw_power": 2.0,
+      "idw_eps": 1e-06,
+      "idw_query_chunk_size": "auto"
+    },
+    "evaluation": {
+      "metrics": [
+        "rmse",
+        "mae",
+        "median_ae",
+        "p90_ae",
+        "los_rmse",
+        "nlos_rmse",
+        "high_wall_rmse",
+        "unclipped_rmse",
+        "non_anchor_rmse",
+        "non_anchor_mae",
+        "non_anchor_p90_ae",
+        "non_anchor_los_rmse",
+        "non_anchor_nlos_rmse",
+        "free_space_rmse",
+        "wall_region_rmse"
+      ],
+      "high_wall_count_threshold": 2,
+      "export_npz": false,
+      "primary_sparse_rate": 0.01,
+      "primary_sparse_seed": 22,
+      "bootstrap_iterations": 100,
+      "bootstrap_confidence": 0.95,
+      "bias_crossfit_folds": 3,
+      "source_model_sparse_rate": 0.01
+    },
+    "system": {
+      "deterministic": true,
+      "num_threads": 1
+    },
+    "deterministic": true,
+    "num_threads": 1,
+    "_config_path": "C:\\Users\\Pankaj\\WallPath-PI\\configs\\config_icassp2025_task2_transfer_unseen_buildings.yaml",
+    "repo_root": "C:\\Users\\Pankaj\\WallPath-PI",
+    "_resolved_data_root": "C:\\Users\\Pankaj\\WallPath-PI\\data\\icassp2025_indoor_converted_task2_full",
+    "_resolved_eval_csv": "C:\\Users\\Pankaj\\WallPath-PI\\data\\icassp2025_indoor_converted_task2_full\\val_split.csv",
+    "_resolved_cache_root": "C:\\Users\\Pankaj\\WallPath-PI\\data\\processed\\cache\\base_maps"
+  },
+  "metrics": {},
+  "artifacts": {
+    "run_dir": "C:\\Users\\Pankaj\\WallPath-PI\\results\\phycom_direct_bias_task2_seed22_r001",
+    "final_evaluation_results_csv": "C:\\Users\\Pankaj\\WallPath-PI\\results\\phycom_direct_bias_task2_seed22_r001\\final_evaluation_results.csv",
+    "per_sample_metrics_csv": "C:\\Users\\Pankaj\\WallPath-PI\\results\\phycom_direct_bias_task2_seed22_r001\\per_sample_metrics.csv",
+    "source_models_dir": "C:\\Users\\Pankaj\\WallPath-PI\\results\\wallpath_pi_task1_final_seed22_r001\\run_1\\models",
+    "sparse_curves_png": "C:\\Users\\Pankaj\\WallPath-PI\\results\\phycom_direct_bias_task2_seed22_r001\\plots\\sparse_curves.png",
+    "model_comparison_png": "C:\\Users\\Pankaj\\WallPath-PI\\results\\phycom_direct_bias_task2_seed22_r001\\plots\\model_comparison_rate_0p01.png"
+  },
+  "dataset_info": {
+    "eval_samples": 750,
+    "target_data_root": "C:\\Users\\Pankaj\\WallPath-PI\\data\\icassp2025_indoor_converted_task2_full",
+    "source_run": "C:\\Users\\Pankaj\\WallPath-PI\\results\\wallpath_pi_task1_final_seed22_r001\\run_1",
+    "methods": [
+      "direct_rf_all_features",
+      "direct_rf_all_features_bias_calibrated",
+      "direct_rf_all_features_bias_crossfit",
+      "direct_extra_all_features",
+      "direct_extra_all_features_bias_calibrated",
+      "direct_extra_all_features_bias_crossfit"
+    ],
+    "sparse_rates": [
+      0.01
+    ],
+    "sparse_seeds": [
+      22
+    ],
+    "source_model_sparse_rate": 0.01
+  },
+  "timing": {
+    "start_time": "2026-10-15 19:14:56",
+    "end_time": "2026-10-15 21:47:01",
+    "duration_seconds": 9124.706
+  },
+  "extra": {
+    "transfer_evaluation": true,
+    "retrained": false,
+    "train_source": "wallpath_pi_task1_final_seed22_r001",
+    "train_source_run": "C:\\Users\\Pankaj\\WallPath-PI\\results\\wallpath_pi_task1_final_seed22_r001\\run_1",
+    "train_source_config_origin": "resolved_config.yaml",
+    "target_dataset": "wallpath_pi_task1_to_task2_unseen_buildings_transfer",
+    "target_data_root": "C:\\Users\\Pankaj\\WallPath-PI\\data\\icassp2025_indoor_converted_task2_full",
+    "target_config": "C:\\Users\\Pankaj\\WallPath-PI\\configs\\config_icassp2025_task2_transfer_unseen_buildings.yaml",
+    "evaluated_sparse_rates": [
+      0.01
+    ],
+    "evaluated_sparse_seeds": [
+      22
+    ],
+    "source_model_sparse_rate": 0.01,
+    "source_model_rates_by_cell": {
+      "rate=0.01,seed=22": 0.01
+    },
+    "non_trained_baselines": [],
+    "ml_methods_by_cell": {
+      "rate=0.01,seed=22": [
+        "direct_rf_all_features",
+        "direct_rf_all_features_bias_calibrated",
+        "direct_rf_all_features_bias_crossfit",
+        "direct_extra_all_features",
+        "direct_extra_all_features_bias_calibrated",
+        "direct_extra_all_features_bias_crossfit"
+      ]
+    },
+    "bias_calibration": {
+      "formula": "mean(anchor_observation_db - frozen_raw_direct_prediction_db)",
+      "anchor_features_cross_fitted": false,
+      "crossfit_methods_to_source_models": {
+        "direct_rf_all_features_bias_crossfit": "direct_rf_all_features",
+        "direct_extra_all_features_bias_crossfit": "direct_extra_all_features"
+      },
+      "crossfit_folds": 3,
+      "crossfit_fold_predictions_exclude_heldout_anchor_observations": true,
+      "anchor_prediction_overwrite": false,
+      "calibrated_methods_to_source_models": {
+        "direct_rf_all_features_bias_calibrated": "direct_rf_all_features",
+        "direct_extra_all_features_bias_calibrated": "direct_extra_all_features"
+      }
+    }
+  },
+  "config_fingerprint": {
+    "resolved_config_md5": "1f5828c9c554bee3d176123135a1737b",
+    "resolved_config_sha256": "91cf4b3fd4f6ba0965e7d478a6d918ef281d07ce79425fc125416f47cb642f8e",
+    "config_path": "C:\\Users\\Pankaj\\WallPath-PI\\configs\\config_icassp2025_task2_transfer_unseen_buildings.yaml",
+    "config_md5": "8827878d1f9a3f5366d04ee729ae076d",
+    "config_sha256": "5b827f44b7456473a6cc49de43206b701b426918fe605d99b91c367614f24505"
+  },
+  "data_fingerprint": {
+    "data_root": "C:\\Users\\Pankaj\\WallPath-PI\\data\\icassp2025_indoor_converted_task2_full",
+    "eval_csv": "C:\\Users\\Pankaj\\WallPath-PI\\data\\icassp2025_indoor_converted_task2_full\\val_split.csv",
+    "eval_csv_md5": "4330c54c2ddc6c5fd7efbc152b9b16c5",
+    "eval_csv_sha256": "ad13ad880fdb4f687b7170fc6a947ea4a3c8caa7e7413c7b8577f090768ce7ee"
+  },
+  "code_fingerprint": {
+    "pipeline_py_path": "C:\\Users\\Pankaj\\WallPath-PI\\src\\wallpath_pi\\training\\pipeline.py",
+    "pipeline_py_md5": "2c8c09b19dd88e8294793212eeb73551",
+    "pipeline_py_sha256": "5ca01ade2d61118b2184437e837af4ed536ece3f7b4b4d96891ac6530df98f57",
+    "features_py_path": "C:\\Users\\Pankaj\\WallPath-PI\\src\\wallpath_pi\\geometry\\features.py",
+    "features_py_md5": "52a05c4d971b16e1eed986257a57186d",
+    "features_py_sha256": "a0fa378d0d6da5b66416bed8283ede0a16bf6e501ef4454d7e1411832fd9b1e5",
+    "raster_py_path": "C:\\Users\\Pankaj\\WallPath-PI\\src\\wallpath_pi\\geometry\\raster.py",
+    "raster_py_md5": "4a5939c850e39b6368fd523b980335c8",
+    "raster_py_sha256": "af0dca9ca870da96fd6bdfc532cfd8f8eae716b83da99cbb2c8252a8a4ce0506",
+    "propagation_py_path": "C:\\Users\\Pankaj\\WallPath-PI\\src\\wallpath_pi\\baselines\\propagation.py",
+    "propagation_py_md5": "2f484933f92665b40f028d5d1cfe890e",
+    "propagation_py_sha256": "58e6c071f6a8b071ca3aa790e930e48ae6a9b7470ae9db3827b57468e09ed50b",
+    "idw_py_path": "C:\\Users\\Pankaj\\WallPath-PI\\src\\wallpath_pi\\baselines\\idw.py",
+    "idw_py_md5": "54b2904ab2d396f30d3b00b1997e5bac",
+    "idw_py_sha256": "8d95617b720641e7217921926ca96d8c1b19f6245dfdd757066b2677f70a604c",
+    "metrics_py_path": "C:\\Users\\Pankaj\\WallPath-PI\\src\\wallpath_pi\\evaluation\\metrics.py",
+    "metrics_py_md5": "ba99f605092995a5a8baf947709d7bdf",
+    "metrics_py_sha256": "6b011aac68af011fdb5941f686ad493d1b99a063a1e3b11c6740a919e439f4c8",
+    "train_py_path": "C:\\Users\\Pankaj\\WallPath-PI\\scripts\\train.py",
+    "train_py_md5": "6e18a64910bf5a5dbc44004eca8e581b",
+    "train_py_sha256": "683f24da73d6078857aab9b1689fc291fb8318260e2b8312e49cc6f9f522ea8c",
+    "evaluate_py_path": "C:\\Users\\Pankaj\\WallPath-PI\\scripts\\evaluate.py",
+    "evaluate_py_md5": "9426da541edd02733812b406959665e6",
+    "evaluate_py_sha256": "23b813f3f7a4044689731e7bc4a14a347ad41819d885cc22f26c6f4d3b0e1958"
+  },
+  "source_manifest": [
+    {
+      "path": "wallpath_pi\\__init__.py",
+      "md5": "c559a32fdb9096a6e6f79f993ea9e08d",
+      "sha256": "ed95457806dceb068b5545d27af039b74313d58fda26d4340d76e21208ab91bc",
+      "bytes": 856
+    },
+    {
+      "path": "wallpath_pi\\baselines\\__init__.py",
+      "md5": "c6c045c9d39216b34abf6de8de7936b6",
+      "sha256": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+      "bytes": 34
+    },
+    {
+      "path": "wallpath_pi\\baselines\\idw.py",
+      "md5": "54b2904ab2d396f30d3b00b1997e5bac",
+      "sha256": "8d95617b720641e7217921926ca96d8c1b19f6245dfdd757066b2677f70a604c",
+      "bytes": 7711
+    },
+    {
+      "path": "wallpath_pi\\baselines\\propagation.py",
+      "md5": "2f484933f92665b40f028d5d1cfe890e",
+      "sha256": "58e6c071f6a8b071ca3aa790e930e48ae6a9b7470ae9db3827b57468e09ed50b",
+      "bytes": 5256
+    },
+    {
+      "path": "wallpath_pi\\data\\__init__.py",
+      "md5": "c6c045c9d39216b34abf6de8de7936b6",
+      "sha256": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+      "bytes": 34
+    },
+    {
+      "path": "wallpath_pi\\data\\dataset.py",
+      "md5": "dfa787cd66fa651e6f5cbaac240ca1d7",
+      "sha256": "6bc9d4316cd3e0142d869b40ede5555967010338d11c078414d911cce3866ea8",
+      "bytes": 6717
+    },
+    {
+      "path": "wallpath_pi\\data\\sparse.py",
+      "md5": "ff1aa992085768fc385474a90e059c65",
+      "sha256": "d412d592a47296958b29cb6cc1f57ce578acae470a7aa65621a3fe4f9112d283",
+      "bytes": 2328
+    },
+    {
+      "path": "wallpath_pi\\data\\splits.py",
+      "md5": "9fa329ad59c38609343ef095d098c303",
+      "sha256": "3cd78be668a825b1163b26dcde7dd288d89b134537e6b40eb6ec9e753761970c",
+      "bytes": 12400
+    },
+    {
+      "path": "wallpath_pi\\data\\synthetic.py",
+      "md5": "65f37cc9ad22d2893a6c65a87905044b",
+      "sha256": "42f901390145e66c82d1a9e4b98a5c9d2cf76522013606ed21ac42168c051902",
+      "bytes": 9688
+    },
+    {
+      "path": "wallpath_pi\\evaluation\\__init__.py",
+      "md5": "c6c045c9d39216b34abf6de8de7936b6",
+      "sha256": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+      "bytes": 34
+    },
+    {
+      "path": "wallpath_pi\\evaluation\\metrics.py",
+      "md5": "ba99f605092995a5a8baf947709d7bdf",
+      "sha256": "6b011aac68af011fdb5941f686ad493d1b99a063a1e3b11c6740a919e439f4c8",
+      "bytes": 7040
+    },
+    {
+      "path": "wallpath_pi\\experiments\\pipeline.py",
+      "md5": "73be8e16db77261f85855d3a23986712",
+      "sha256": "af5bf3eb343a86b652c34e679ee60057526e00d47fe4649de67f163fbf949363",
+      "bytes": 2296
+    },
+    {
+      "path": "wallpath_pi\\features\\__init__.py",
+      "md5": "d41d8cd98f00b204e9800998ecf8427e",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "wallpath_pi\\features\\raster.py",
+      "md5": "417a67015dad216bdbbca0bfb86da2f9",
+      "sha256": "d229e6129ef4507d6048cc172dfb8117eeac58f5ed5108611f6e6f5446d03cf4",
+      "bytes": 2984
+    },
+    {
+      "path": "wallpath_pi\\features\\sparse.py",
+      "md5": "ea52964798e7b75cd5f6f62d3bec615f",
+      "sha256": "72d3ad0c7db2b5e3d2f35a455b9c2163abdaf9ce7bbe9a03f496c739f9251720",
+      "bytes": 3412
+    },
+    {
+      "path": "wallpath_pi\\geometry\\__init__.py",
+      "md5": "c6c045c9d39216b34abf6de8de7936b6",
+      "sha256": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+      "bytes": 34
+    },
+    {
+      "path": "wallpath_pi\\geometry\\cache.py",
+      "md5": "e4d9a8b5cde1833458273628aaf42064",
+      "sha256": "5a303fe03dc3885a71bd356af799b5f0ed8b80ac55fb35c4bbc740b5bc3d4da8",
+      "bytes": 6695
+    },
+    {
+      "path": "wallpath_pi\\geometry\\features.py",
+      "md5": "52a05c4d971b16e1eed986257a57186d",
+      "sha256": "a0fa378d0d6da5b66416bed8283ede0a16bf6e501ef4454d7e1411832fd9b1e5",
+      "bytes": 10631
+    },
+    {
+      "path": "wallpath_pi\\geometry\\raster.py",
+      "md5": "4a5939c850e39b6368fd523b980335c8",
+      "sha256": "af0dca9ca870da96fd6bdfc532cfd8f8eae716b83da99cbb2c8252a8a4ce0506",
+      "bytes": 5058
+    },
+    {
+      "path": "wallpath_pi\\models\\__init__.py",
+      "md5": "c6c045c9d39216b34abf6de8de7936b6",
+      "sha256": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+      "bytes": 34
+    },
+    {
+      "path": "wallpath_pi\\models\\registry.py",
+      "md5": "1b7adb1a47f676aac8426f8356c2d98c",
+      "sha256": "cda3104e84820a79972eb9d6cf685be20986ae7f2b7dbd8bf5bcda192282ebf6",
+      "bytes": 3303
+    },
+    {
+      "path": "wallpath_pi\\physics\\__init__.py",
+      "md5": "d41d8cd98f00b204e9800998ecf8427e",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "wallpath_pi\\physics\\pathloss.py",
+      "md5": "d6df622b141a7c2abd3e77f04b33666b",
+      "sha256": "c4c4fb722060efa6b3a132445a32363256f21e93a2057a48864a4166d26579b8",
+      "bytes": 2392
+    },
+    {
+      "path": "wallpath_pi\\training\\__init__.py",
+      "md5": "c6c045c9d39216b34abf6de8de7936b6",
+      "sha256": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+      "bytes": 34
+    },
+    {
+      "path": "wallpath_pi\\training\\pipeline.py",
+      "md5": "2c8c09b19dd88e8294793212eeb73551",
+      "sha256": "5ca01ade2d61118b2184437e837af4ed536ece3f7b4b4d96891ac6530df98f57",
+      "bytes": 64144
+    },
+    {
+      "path": "wallpath_pi\\utils\\__init__.py",
+      "md5": "c6c045c9d39216b34abf6de8de7936b6",
+      "sha256": "2c378f50997e63323caa072aea5bad717979314224201a144c0628305ebcbaa2",
+      "bytes": 34
+    },
+    {
+      "path": "wallpath_pi\\utils\\config.py",
+      "md5": "125cd06d3719431752239b9e6f1aa924",
+      "sha256": "68d1ed9a3272c2ba6078d38b732a22c6f64ab019f6abe07047d239c7c2290b26",
+      "bytes": 4825
+    },
+    {
+      "path": "wallpath_pi\\utils\\hashing.py",
+      "md5": "beba7bc5c2670b8573b9ae1061feeeca",
+      "sha256": "b8c8d791cccbeaf35f1177b881c14d08561c9f64febe393ca1fc339635cae9de",
+      "bytes": 4156
+    },
+    {
+      "path": "wallpath_pi\\utils\\paths.py",
+      "md5": "44d56d95a5f31d941ce92cf109f78c98",
+      "sha256": "600ca95152dee56a58874de1efb3cf6b41bee1cbfe30ad2ba44ad162f89a0538",
+      "bytes": 3918
+    },
+    {
+      "path": "wallpath_pi\\utils\\plotter.py",
+      "md5": "e9f45ea3fc12547eb0873d0f4db3748a",
+      "sha256": "dc35385cbf335f0da6c0ebe14937874fca758ca8517edd6ce938eb85688c109f",
+      "bytes": 16522
+    },
+    {
+      "path": "wallpath_pi\\utils\\run_summary.py",
+      "md5": "9b0157f2e94aa86eea592ae6917b30b6",
+      "sha256": "68f3e612cb839c169d130359429566b2a93a023523dff556fa13e027390b7dac",
+      "bytes": 4980
+    },
+    {
+      "path": "wallpath_pi\\utils\\seed.py",
+      "md5": "ec287b2fb9ee565c36550bc0d52f4608",
+      "sha256": "6a25ecda4d84e5cc9ea2979ddda78c418d5318eba6ec35034fba4ed8a644025b",
+      "bytes": 2597
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "previous_fingerprint": "cb2ee4ca4722a8001f477813187d7c6756374ee07789d3114dce70b4b4c84bab",
+  "new_adapter_sha256": "1a28436b2fd95059071c2e2ce6ebfb9ca27528f730182ae22f4a1ef66e86f8c7",
+  "extra_epochs": 20,
+  "reason": "Best source-validation epoch reached ceiling; no heldout results used"
+}

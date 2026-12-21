@@ -1,0 +1,62 @@
+% Overview of propagation-guided residual learning from sparse measurements.
+% Built with XeLaTeX by scripts/analysis/make_paper_figures.py.
+% DejaVu Sans and the sizes below match the printed text of the matplotlib figures (Figs 3, S1, S2).
+\documentclass[border=3pt]{standalone}
+\usepackage{amsmath}
+\usepackage{unicode-math}
+\setmainfont{DejaVuSans.ttf}[BoldFont=DejaVuSans-Bold.ttf, ItalicFont=DejaVuSans-Oblique.ttf,
+    BoldItalicFont=DejaVuSans-BoldOblique.ttf]
+\setmathfont{latinmodern-math.otf}
+\setmathfont{DejaVuSans-Oblique.ttf}[range={it/{latin,Latin,greek,Greek}}]
+\setmathfont{DejaVuSans.ttf}[range={up/{latin,Latin,greek,Greek,num}}]
+\setmathfont{DejaVuSans-BoldOblique.ttf}[range={bfit/{latin,Latin,greek,Greek}}]
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc}
+\begin{document}
+\begin{tikzpicture}[
+    font=\fontsize{7.05}{8.5}\selectfont,
+    node distance=4mm,
+    box/.style={draw=black!70, rounded corners=1.5pt, align=flush center, minimum height=12mm,
+                text width=26.5mm, inner sep=2pt, fill=white},
+    adapt/.style={box, fill=orange!10},
+    learn/.style={box, fill=blue!8},
+    frozen/.style={box, fill=blue!8, very thick},
+    result/.style={box, fill=green!8},
+    arr/.style={-{Stealth[length=1.8mm]}, semithick},
+    lane/.style={draw=black!35, dashed, rounded corners=3pt, inner sep=2.5mm},
+    lab/.style={font=\fontsize{7.58}{9.1}\selectfont, anchor=south west, inner sep=1pt},
+]
+% (a) Source training
+\node[box] (sMap) {Source map $s$\\ (Task~1, B1--B20),\\ dense $L_s$ known};
+\node[adapt, right=of sMap] (sPrior) {Anchors $\mathcal{A}_s$\\ refit the prior\\ $\widehat{L}^{\mathrm{P}}_s$};
+\node[adapt, right=of sPrior] (sFeat) {Inputs $\symbfit{\phi}_s$, incl.\\ anchor residuals};
+\node[learn, right=of sFeat] (sLearn) {Fit learner $f_\theta$ to\\ $r_s=L_s-\widehat{L}^{\mathrm{P}}_s$};
+\draw[arr] (sMap) -- (sPrior);
+\draw[arr] (sPrior) -- (sFeat);
+\draw[arr] (sFeat) -- (sLearn);
+
+% (b) Frozen target inference
+\node[box, below=14mm of sMap] (tMap) {Target map $t$\\ (unseen building,\\ frequency, antenna)};
+\node[adapt, right=of tMap] (tPrior) {Anchors $\mathcal{A}_t$\\ refit the prior\\ $\widehat{L}^{\mathrm{P}}_t$};
+\node[adapt, right=of tPrior] (tFeat) {Inputs $\symbfit{\phi}_t$, incl.\\ anchor residuals};
+\node[frozen, right=of tFeat] (tLearn) {Frozen learner\\ $\widehat{r}_t=f_\theta(\symbfit{\phi}_t)$};
+\node[result, right=of tLearn] (tOut) {Estimate\\ $\widehat{L}_t=\widehat{L}^{\mathrm{P}}_t+\widehat{r}_t$};
+\draw[arr] (tMap) -- (tPrior);
+\draw[arr] (tPrior) -- (tFeat);
+\draw[arr] (tFeat) -- (tLearn);
+\draw[arr] (tLearn) -- (tOut);
+\draw[arr, very thick, blue!60!black] (sLearn.south) -- node[right, font=\fontsize{6.17}{7.4}\selectfont, text=black, align=left] {$\theta$ copied,\\ no update} (tLearn.north);
+
+% Direct counterpart
+\node[box, dashed, below=5mm of tLearn, text width=52mm, minimum height=9mm] (direct)
+    {Direct counterpart with the same inputs:\\ $\widehat{L}^{\mathrm{direct}}_t=h_\eta(\symbfit{\phi}_t)$};
+\draw[arr, dashed] (tFeat.south) |- (direct.west);
+
+\begin{scope}[on background layer]
+    \node[lane, fit=(sMap) (sLearn)] (laneA) {};
+    \node[lane, fit=(tMap) (tOut) (direct)] (laneB) {};
+\end{scope}
+\node[lab] at (laneA.north west) {(a) Source training};
+\node[lab] at (laneB.north west) {(b) Frozen inference on a target map};
+\end{tikzpicture}
+\end{document}

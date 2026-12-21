@@ -1,0 +1,13 @@
+{
+  "state": "completed",
+  "maps": 250,
+  "methods": [
+    "multi_wall",
+    "multi_wall_residual_idw",
+    "unet_direct",
+    "unet_direct_anchor_bias",
+    "unet_residual",
+    "unet_residual_anchor_bias"
+  ],
+  "source_weights_updated": false
+}

@@ -1,0 +1,3 @@
+scene_id,sample_id,source_sparse_rate,target_sparse_rate,sparse_seed,total_anchor_count,checked_anchor_count,ordinary_bias_checked_db,leave_one_out_bias_checked_db,bias_difference_loo_minus_ordinary_db,mean_abs_prediction_shift_db,max_abs_prediction_shift_db,method
+B21,B21_Ant1_f1_S0,0.01,0.01,11,172,8,0.002310230937801805,0.9478894397922097,0.9455792088544079,3.5546216227058487,13.931367666079325,direct_rf_all_features
+B21,B21_Ant1_f1_S1,0.01,0.01,11,172,8,0.17190672215245595,2.1123976537794276,1.9404909316269716,1.9404909316269716,5.475276446729119,direct_rf_all_features

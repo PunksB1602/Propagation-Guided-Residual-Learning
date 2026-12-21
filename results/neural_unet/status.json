@@ -1,0 +1,9 @@
+{
+  "state": "neural_frozen_evaluation",
+  "task": 3,
+  "seed": 11,
+  "target_rate": 0.05,
+  "maps": 2370,
+  "total": 5550,
+  "updated_at": "2026-10-14T21:59:49"
+}

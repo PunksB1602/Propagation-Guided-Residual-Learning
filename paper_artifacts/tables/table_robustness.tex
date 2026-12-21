@@ -1,0 +1,30 @@
+\begin{table}[htbp]
+\centering
+\caption{Sensitivity of the frozen WallPath-PI model, trained at 1\% anchors, to the target-anchor rate and to zero-mean Gaussian noise on the anchor values. RMSE in dB as mean $\pm$ SD over the $n$ anchor seeds run. $\Delta$ is the change in full-grid RMSE from the 1\%, noise-free reference with the same seeds. Anchors is the median (minimum--maximum) number of target anchors per map.}
+\label{tab:robustness}
+\small
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lcccccc}
+\toprule
+Task & Condition & $n$ & Anchors & Full grid & Non-anchor & $\Delta$ (dB) \\
+\midrule
+\multicolumn{7}{l}{\emph{Target-anchor rate, no added noise}} \\
+2 & 0.5\% & 3 & 264 (86--946) & 5.429 $\pm$ 0.021 & 5.441 $\pm$ 0.021 & +0.610 \\
+2 & 1\% & 3 & 528 (172--1891) & 4.819 $\pm$ 0.006 & 4.839 $\pm$ 0.006 & ref. \\
+2 & 5\% & 3 & 2640 (859--9455) & 3.932 $\pm$ 0.032 & 4.006 $\pm$ 0.033 & $-$0.886 \\
+3 & 0.5\% & 3 & 264 (86--946) & 5.946 $\pm$ 0.018 & 5.958 $\pm$ 0.018 & +0.626 \\
+3 & 1\% & 3 & 528 (172--1891) & 5.320 $\pm$ 0.018 & 5.340 $\pm$ 0.019 & ref. \\
+3 & 5\% & 1 & 2640 (859--9455) & 4.487 & 4.555 & $-$0.812 \\
+\midrule
+\multicolumn{7}{l}{\emph{Anchor noise standard deviation, 1\% anchors}} \\
+2 & 0~dB & 3 & 528 (172--1891) & 4.819 $\pm$ 0.006 & 4.839 $\pm$ 0.006 & ref. \\
+2 & 1~dB & 3 & 528 (172--1891) & 4.852 $\pm$ 0.006 & 4.872 $\pm$ 0.006 & +0.034 \\
+2 & 2~dB & 3 & 528 (172--1891) & 4.948 $\pm$ 0.007 & 4.966 $\pm$ 0.007 & +0.130 \\
+2 & 4~dB & 3 & 528 (172--1891) & 5.275 $\pm$ 0.010 & 5.286 $\pm$ 0.010 & +0.457 \\
+3 & 0~dB & 1 & 528 (172--1891) & 5.299 & 5.320 & ref. \\
+3 & 1~dB & 1 & 528 (172--1891) & 5.329 & 5.349 & +0.030 \\
+3 & 2~dB & 1 & 528 (172--1891) & 5.415 & 5.432 & +0.115 \\
+3 & 4~dB & 1 & 528 (172--1891) & 5.713 & 5.724 & +0.414 \\
+\bottomrule
+\end{tabular}
+\end{table}

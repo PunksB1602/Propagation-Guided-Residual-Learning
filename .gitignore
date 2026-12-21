@@ -1,0 +1,47 @@
+# Canonical generated-data policy
+# Run outputs are tracked so results stay reviewable. Model artifacts are not:
+# the .joblib estimators run to several GB and are regenerable from the configs.
+/results/**/models/
+/data/
+*.bak
+
+# Local model/checkpoint and cache artifacts
+/models/
+/artifacts/
+.cache/
+*.joblib
+*.joblib.tmp
+*.pkl
+*.pkl.tmp
+*.npz.tmp
+*.pt
+*.pth
+/results/**/feature_cache/
+/results/**/cache_seed*/
+/third_party/
+
+# Python environments and caches
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Logs, coverage, notebooks, editors, and OS files
+logs/
+*.log
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*note.ini

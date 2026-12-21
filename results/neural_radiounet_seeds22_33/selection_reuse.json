@@ -1,0 +1,9 @@
+{
+  "source": "results/review_response_48h/radiounet",
+  "recipe_sha256": "f495f68dc781f59f640d0d5487a4c9d3f10a8029b45f92ea8e86f6082fb11fea",
+  "epochs": [
+    40,
+    68
+  ],
+  "reason": "Replicate the frozen source-only recipe across additional seeds; no retuning"
+}

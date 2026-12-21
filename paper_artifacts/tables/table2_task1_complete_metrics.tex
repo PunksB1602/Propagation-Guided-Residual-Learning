@@ -1,0 +1,50 @@
+\begin{table*}[t]
+\centering
+\caption{Task~1 mean per-map MAE and P90 absolute error (dB) on B21--B25 by anchor rate $\rho$, under full-grid and non-anchor scoring, as mean $\pm$ SD over the three anchor seeds. Bold marks the lowest value among these methods at each rate in each panel.}
+\label{tab:task1-mae-p90}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lcccc}
+\toprule
+Method & 0.005 & 0.010 & 0.050 & 0.100 \\
+\midrule
+\multicolumn{5}{l}{\textit{Full-grid MAE}} \\
+WallPath-PI & 2.228 $\pm$ 0.002 & 1.921 $\pm$ 0.006 & \textbf{1.324 $\pm$ 0.003} & \textbf{1.084 $\pm$ 0.001} \\
+Direct RF & \textbf{2.156 $\pm$ 0.006} & \textbf{1.898 $\pm$ 0.004} & 1.369 $\pm$ 0.004 & 1.137 $\pm$ 0.002 \\
+Direct ExtraTrees & 2.168 $\pm$ 0.011 & 1.908 $\pm$ 0.010 & 1.395 $\pm$ 0.004 & 1.180 $\pm$ 0.004 \\
+Multi-wall residual IDW & 2.734 $\pm$ 0.004 & 2.458 $\pm$ 0.004 & 1.985 $\pm$ 0.005 & 1.796 $\pm$ 0.000 \\
+IDW & 3.511 $\pm$ 0.001 & 3.119 $\pm$ 0.005 & 2.470 $\pm$ 0.003 & 2.224 $\pm$ 0.003 \\
+Multi-wall & 4.596 $\pm$ 0.011 & 4.559 $\pm$ 0.003 & 4.545 $\pm$ 0.003 & 4.544 $\pm$ 0.002 \\
+Log-distance & 6.029 $\pm$ 0.002 & 6.009 $\pm$ 0.004 & 5.993 $\pm$ 0.001 & 5.991 $\pm$ 0.001 \\
+\midrule
+\multicolumn{5}{l}{\textit{Non-anchor MAE}} \\
+WallPath-PI & 2.237 $\pm$ 0.002 & 1.937 $\pm$ 0.006 & \textbf{1.382 $\pm$ 0.003} & \textbf{1.187 $\pm$ 0.001} \\
+Direct RF & \textbf{2.164 $\pm$ 0.006} & \textbf{1.911 $\pm$ 0.004} & 1.422 $\pm$ 0.004 & 1.240 $\pm$ 0.003 \\
+Direct ExtraTrees & 2.175 $\pm$ 0.011 & 1.921 $\pm$ 0.010 & 1.443 $\pm$ 0.004 & 1.275 $\pm$ 0.004 \\
+Multi-wall residual IDW & 2.748 $\pm$ 0.004 & 2.483 $\pm$ 0.004 & 2.089 $\pm$ 0.005 & 1.996 $\pm$ 0.000 \\
+IDW & 3.529 $\pm$ 0.001 & 3.151 $\pm$ 0.005 & 2.600 $\pm$ 0.003 & 2.471 $\pm$ 0.003 \\
+Multi-wall & 4.597 $\pm$ 0.011 & 4.560 $\pm$ 0.003 & 4.545 $\pm$ 0.002 & 4.545 $\pm$ 0.001 \\
+Log-distance & 6.030 $\pm$ 0.002 & 6.009 $\pm$ 0.004 & 5.994 $\pm$ 0.001 & 5.991 $\pm$ 0.001 \\
+\midrule
+\multicolumn{5}{l}{\textit{Full-grid P90 absolute error}} \\
+WallPath-PI & 5.422 $\pm$ 0.009 & 4.808 $\pm$ 0.016 & \textbf{3.480 $\pm$ 0.006} & \textbf{2.906 $\pm$ 0.000} \\
+Direct RF & 5.357 $\pm$ 0.028 & \textbf{4.776 $\pm$ 0.016} & 3.527 $\pm$ 0.010 & 2.978 $\pm$ 0.007 \\
+Direct ExtraTrees & \textbf{5.355 $\pm$ 0.031} & 4.781 $\pm$ 0.030 & 3.553 $\pm$ 0.011 & 3.027 $\pm$ 0.010 \\
+Multi-wall residual IDW & 6.147 $\pm$ 0.003 & 5.586 $\pm$ 0.019 & 4.578 $\pm$ 0.011 & 4.232 $\pm$ 0.003 \\
+IDW & 7.813 $\pm$ 0.014 & 6.938 $\pm$ 0.016 & 5.496 $\pm$ 0.008 & 5.038 $\pm$ 0.007 \\
+Multi-wall & 9.417 $\pm$ 0.019 & 9.372 $\pm$ 0.011 & 9.336 $\pm$ 0.019 & 9.343 $\pm$ 0.005 \\
+Log-distance & 12.172 $\pm$ 0.013 & 12.126 $\pm$ 0.003 & 12.095 $\pm$ 0.009 & 12.089 $\pm$ 0.004 \\
+\midrule
+\multicolumn{5}{l}{\textit{Non-anchor P90 absolute error}} \\
+WallPath-PI & 5.434 $\pm$ 0.009 & 4.832 $\pm$ 0.016 & \textbf{3.587 $\pm$ 0.005} & \textbf{3.107 $\pm$ 0.001} \\
+Direct RF & 5.369 $\pm$ 0.027 & \textbf{4.798 $\pm$ 0.015} & 3.626 $\pm$ 0.011 & 3.170 $\pm$ 0.006 \\
+Direct ExtraTrees & \textbf{5.365 $\pm$ 0.031} & 4.801 $\pm$ 0.030 & 3.647 $\pm$ 0.011 & 3.208 $\pm$ 0.010 \\
+Multi-wall residual IDW & 6.160 $\pm$ 0.003 & 5.611 $\pm$ 0.019 & 4.682 $\pm$ 0.011 & 4.434 $\pm$ 0.003 \\
+IDW & 7.827 $\pm$ 0.014 & 6.965 $\pm$ 0.017 & 5.603 $\pm$ 0.008 & 5.236 $\pm$ 0.008 \\
+Multi-wall & 9.419 $\pm$ 0.019 & 9.373 $\pm$ 0.011 & 9.337 $\pm$ 0.017 & 9.345 $\pm$ 0.003 \\
+Log-distance & 12.173 $\pm$ 0.013 & 12.127 $\pm$ 0.002 & 12.095 $\pm$ 0.008 & 12.089 $\pm$ 0.002 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

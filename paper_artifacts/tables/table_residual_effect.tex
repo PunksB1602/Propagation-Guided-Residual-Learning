@@ -1,0 +1,23 @@
+\begin{table*}[htbp]
+\centering
+\caption{Effect of the prediction target with identical inputs: mean per-map RMSE (dB) at 1\% anchors, averaged over the three anchor seeds, of learners that predict the path loss (Direct) or the residual of the refitted prior (Residual). Change is (residual $-$ direct)/direct, so negative values favor the residual target. Inputs is the number of input features, which the U-Nets take as maps. U-Net values come from a separate implementation (Table~\ref{tab:neural-reconstruction}).}
+\label{tab:residual-effect}
+\footnotesize
+\setlength{\tabcolsep}{2.8pt}
+\begin{tabular}{@{}>{\raggedright\arraybackslash}p{2.4cm}cccccccccc@{}}
+\toprule
+& & \multicolumn{3}{c}{Task 1} & \multicolumn{3}{c}{Task 2} & \multicolumn{3}{c}{Task 3} \\
+& & \multicolumn{3}{c}{(no frequency/antenna shift)} & \multicolumn{3}{c}{(frequencies)} & \multicolumn{3}{c}{(frequencies, antennas)} \\
+\cmidrule(lr){3-5}\cmidrule(lr){6-8}\cmidrule(l){9-11}
+Learner and prior & Inputs & Direct & Residual & Change & Direct & Residual & Change & Direct & Residual & Change \\
+\midrule
+ExtraTrees,\newline multi-wall & 27 & 2.878 & 2.967 & 3.1\% & 5.519 & 4.819 & $-$12.7\% & 7.767 & 5.320 & $-$31.5\% \\
+\addlinespace[3pt]
+ExtraTrees,\newline log-distance & 25 & 2.643 & 2.665 & 0.8\% & 6.016 & 4.292 & $-$28.6\% & 10.076 & 4.501 & $-$55.3\% \\
+\addlinespace[3pt]
+Random forest,\newline multi-wall & 27 & 2.890 & 2.998 & 3.7\% & 4.927 & 5.240 & 6.4\% & 5.871 & 6.300 & 7.3\% \\
+\addlinespace[3pt]
+U-Net,\newline multi-wall & maps & 2.162 & 2.085 & $-$3.5\% & 5.156 & 3.725 & $-$27.8\% & 6.590 & 4.077 & $-$38.1\% \\
+\bottomrule
+\end{tabular}
+\end{table*}

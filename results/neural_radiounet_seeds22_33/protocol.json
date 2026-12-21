@@ -1,0 +1,77 @@
+{
+  "settings": {
+    "upstream_commit": "36ab70663443af615c37051ce97da14d04925c7a",
+    "seeds": [
+      22,
+      33
+    ],
+    "anchor_rate": 0.01,
+    "min_anchors": 16,
+    "selection_epochs": 50,
+    "selection_min_epochs": 10,
+    "selection_patience": 10,
+    "learning_rate": 0.0001,
+    "lr_step": 30,
+    "lr_gamma": 0.1,
+    "crop_size": 256,
+    "gain_reference_db": 160.0,
+    "structural_scale": 255.0,
+    "training_buildings": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+    ],
+    "validation_buildings": [
+      17,
+      18,
+      19,
+      20
+    ]
+  },
+  "upstream": "36ab70663443af615c37051ce97da14d04925c7a",
+  "upstream_module_sha256": "60ee896f812710f6710cc0f3fc2f573844c0ebaabb4c331b452ed259bfd24235",
+  "adapter_sha256": "273131dc578a852b92775153992f083778f9716945dffb8dddfdfb6248be056c",
+  "torch": "2.14.0+cu130",
+  "helper_sha256": "0ec5ee5c88ed49c049f6f181e3efd1cbd548dca0ba2b26856468c506fb1d79df",
+  "data_modules": {
+    "src/wallpath_pi/data/dataset.py": "5562ae8838cb11ef7d0bf09c050d48b66ef20d5c93f02572091e00603ab32e79",
+    "src/wallpath_pi/data/sparse.py": "3c7c692d5bc94ba1f1a638b4f127e2c85033cb6e43ce0078b49d267bee9d9289"
+  },
+  "manifest_sha256": {
+    "1": "2138ca44455b30db580ecd8d7cde17476b612ca88483033baae9f98c82a1c51f",
+    "3": "a43b5e0973252b4a5dbe2e1f7e615cf70bcda350265874779cd188d609904b13"
+  },
+  "dataset_fingerprints_sha256": "3cac464fefe1092581928b9fef1464d347c288e49e9833b71f322be947ed45be",
+  "fingerprint": "b8d61eb164c4d267475309ef68ceea987a8d582a561d9b3e5dfec8c6292eefcc",
+  "exact_published_dataset_reproduction": false,
+  "adaptations": [
+    "5 indoor channels",
+    "structural bytes /255",
+    "gain=160-pathloss in dB",
+    "native-resolution crops and padded tiles",
+    "fixed matched anchor masks",
+    "batch size 1",
+    "valid-pixel loss",
+    "off-raster transmitters projected onto border"
+  ],
+  "input_channels": [
+    "reflectance",
+    "transmittance",
+    "transmitter",
+    "sparse_gain",
+    "anchor_mask"
+  ]
+}

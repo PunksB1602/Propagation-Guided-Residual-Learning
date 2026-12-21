@@ -1,0 +1,85 @@
+{
+  "source_npz": "C:\\Users\\Pankaj\\WallPath-PI_AEU_qualitative_export_v1\\selected_task3_cases.npz",
+  "source_npz_sha256": "1cde27e5cbbd24de2f13ece3c451dd41ebaf03db470b3f8399b432e80af158bf",
+  "source_validation_csv": "C:\\Users\\Pankaj\\WallPath-PI_AEU_qualitative_export_v1\\selected_case_validation.csv",
+  "source_validation_csv_sha256": "73dc95768740eee1d39fde4ed9c1a79b4fdc8704ef3658fab0d31da1ead5ab06",
+  "source_metadata_json": "C:\\Users\\Pankaj\\WallPath-PI_AEU_qualitative_export_v1\\selected_case_metadata.json",
+  "source_metadata_json_sha256": "e506cf9dbd7065f505306195bbeb53103d6eee35b3eb7c21d9712c9219f7010e",
+  "design": {
+    "main": "separate prediction and error strips under one manuscript figure caption",
+    "supplement": "separate prediction and error strips for each transfer condition",
+    "prediction_display_range": "2nd to 98th percentile of valid ground-truth path-loss values within each case",
+    "prediction_colorbar_extension": "both",
+    "error_display_range": "0 to the shared 99th percentile of both methods' valid absolute errors within each case",
+    "error_colorbar_extension": "max",
+    "anchors": "shown only on the ground-truth panel",
+    "transmitter": "shown on ground truth and prediction panels with clip_on=False",
+    "colorbar_labels": "display-limit explanations moved to captions"
+  },
+  "outputs": {
+    "task3_b23_predictions_v4.png": {
+      "size_bytes": 617380,
+      "sha256": "49dc5e8d6e3f1beef6cdca87a3bd779a4471cbaa5adce887fb9c8369d3bd0bcd"
+    },
+    "task3_b23_predictions_v4.pdf": {
+      "size_bytes": 76517,
+      "sha256": "dbecf93a38fd7d3a673203f8e00811dba301c3fd5614abbb4946b04a8e2e5367"
+    },
+    "task3_b23_errors_v4.png": {
+      "size_bytes": 936365,
+      "sha256": "425a9b8c22549123c7d32da47ab1816aaa3dba46f0096059129babf6fb3917e3"
+    },
+    "task3_b23_errors_v4.pdf": {
+      "size_bytes": 71291,
+      "sha256": "ea1bd18d036917f67a6535c32060a51dc5d92024a7acc0733aa030a63349cb2f"
+    },
+    "supp_source_like_predictions_v4.png": {
+      "size_bytes": 150768,
+      "sha256": "161a0c80e2f9f395335913f5cd582a56c23b3f46f6d040032ece0403ae6ab7e7"
+    },
+    "supp_source_like_predictions_v4.pdf": {
+      "size_bytes": 57049,
+      "sha256": "091912f7fcd220ce2cef313a3ef5b26f4b9f32df31375ae70aaacc12dd70c123"
+    },
+    "supp_source_like_errors_v4.png": {
+      "size_bytes": 169321,
+      "sha256": "4472eafb5b151bb5ff3ccd40f41cc36ad977c7e97df8e4553f73bc54d61d8a94"
+    },
+    "supp_source_like_errors_v4.pdf": {
+      "size_bytes": 58193,
+      "sha256": "2c8cb056ebeb5c31de2b53e3ccbc10f24054d23065058d6202b1bef9824df12b"
+    },
+    "supp_frequency_shift_predictions_v4.png": {
+      "size_bytes": 262804,
+      "sha256": "5388a8f542ed699a95c19746fd32a7723bab493dfe6862f52fc3141289c5f28f"
+    },
+    "supp_frequency_shift_predictions_v4.pdf": {
+      "size_bytes": 56127,
+      "sha256": "442292b17aa0a27d5819aeac17f41052f89b726c2c1729869e5eac3ac39b72e8"
+    },
+    "supp_frequency_shift_errors_v4.png": {
+      "size_bytes": 345422,
+      "sha256": "48144008ea18fe746edbf901e9495b49f2dbe32ae4ea0f5cd64ac4489d1e2868"
+    },
+    "supp_frequency_shift_errors_v4.pdf": {
+      "size_bytes": 53515,
+      "sha256": "4a2c2b17c15cbe40107bb0f0cd019c0f38bfb1aa52d29edc79244b2961f0cab1"
+    },
+    "supp_additional_antenna_predictions_v4.png": {
+      "size_bytes": 617380,
+      "sha256": "49dc5e8d6e3f1beef6cdca87a3bd779a4471cbaa5adce887fb9c8369d3bd0bcd"
+    },
+    "supp_additional_antenna_predictions_v4.pdf": {
+      "size_bytes": 76517,
+      "sha256": "f215507bd5cd6e16473e407025129a270ef1329e01ec25bfb020625293636bee"
+    },
+    "supp_additional_antenna_errors_v4.png": {
+      "size_bytes": 936365,
+      "sha256": "425a9b8c22549123c7d32da47ab1816aaa3dba46f0096059129babf6fb3917e3"
+    },
+    "supp_additional_antenna_errors_v4.pdf": {
+      "size_bytes": 71291,
+      "sha256": "ebbf830e88b6f2ef3e48afe24a98bb311954bc2d2f23086a991d36fe6f0de5ee"
+    }
+  }
+}

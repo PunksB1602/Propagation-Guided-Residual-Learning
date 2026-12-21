@@ -1,0 +1,13 @@
+{
+  "epochs": [
+    40,
+    68
+  ],
+  "validation_buildings": [
+    17,
+    18,
+    19,
+    20
+  ],
+  "heldout_tuning": false
+}

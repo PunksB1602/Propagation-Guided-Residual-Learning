@@ -1,0 +1,2 @@
+method,rmse,non_anchor_rmse,non_anchor_mae,non_anchor_p90_ae
+RadioUNet_s_indoor_adapter,4.666598356407206,4.6824757108120165,3.257106801636584,7.742509300622854
