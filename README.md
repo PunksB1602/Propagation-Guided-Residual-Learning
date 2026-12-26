@@ -1,6 +1,6 @@
 # Propagation-Guided Residual Learning for Indoor Path-Loss Maps
 
-Code and results for the paper *Propagation-Guided Residual Learning from Sparse Measurements for Indoor Path-Loss Maps across Unseen Frequencies and Antennas* by Dinanath Padhya and Pankaj Bhatt.
+Code and results for the paper *Propagation-Guided Residual Learning from Sparse Measurements for Indoor Path-Loss Maps across Unseen Frequencies and Antennas* by Dinanath Padhya and Pankaj Bhatt, published in *Physical Communication* ([doi:10.1016/j.phycom.2026.103542](https://doi.org/10.1016/j.phycom.2026.103542)).
 
 This work predicts dense indoor path-loss maps from a small number of measured anchor points. For each map, a simple propagation model (the prior) is refitted to the anchors, and a learner trained on other buildings and then kept frozen predicts only the remaining residual. WallPath-PI is the implementation of this formulation with a multi-wall prior and an ExtraTrees residual learner on raster wall features and the anchors. The work compares learners that predict the residual with learners that predict the path loss directly from the same inputs, and asks whether the residual target transfers better to unseen frequencies and antennas. No dense label of an evaluated map is used before prediction. The wall descriptors are material proxies derived from the reflectance and transmittance channels of the input images, not annotated materials. The Python package `wallpath_pi` is named after WallPath-PI and contains all methods of this work.
 
@@ -220,6 +220,24 @@ eval_outputs_primary.npz       dense predictions, written only with evaluation.e
 ```
 
 All run outputs except the model files are committed. The contents of `run_summary.json` are described in [docs/REPRODUCIBILITY.md](docs/REPRODUCIBILITY.md).
+
+## Citation
+
+Please cite the article when using this code or its results:
+
+D. Padhya, P. Bhatt, Propagation-guided residual learning from sparse measurements for indoor path-loss maps across unseen frequencies and antennas, *Physical Communication* 82 (2027) 103542. https://doi.org/10.1016/j.phycom.2026.103542
+
+```bibtex
+@article{PADHYA2027103542,
+  author  = {Dinanath Padhya and Pankaj Bhatt},
+  title   = {Propagation-guided residual learning from sparse measurements for indoor path-loss maps across unseen frequencies and antennas},
+  journal = {Physical Communication},
+  volume  = {82},
+  pages   = {103542},
+  year    = {2027},
+  doi     = {10.1016/j.phycom.2026.103542}
+}
+```
 
 ## Licence
 
